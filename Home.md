@@ -1,8 +1,4 @@
 
-+ [English](Home) | [日本語](ホーム)
-
----
-
 # microbit-dal-ext-kit-example
 
 An example for using `microbit-dal-ext-kit`
