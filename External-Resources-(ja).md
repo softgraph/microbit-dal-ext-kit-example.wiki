@@ -1,8 +1,4 @@
 
-+ [日本語](外部リソース) | [English](External-Resources)
-
----
-
 ## 外部リソース
 
 ### Build Environment
