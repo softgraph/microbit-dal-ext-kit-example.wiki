@@ -1,6 +1,6 @@
 ## Build Environment
 
-### Offline development tools
+### Offline development tools (`yotta` and `srecord`)
 
 + Mac OS X
 	+ [Install yotta and dependencies - Installation on Mac OSX (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/#install-yotta-and-dependencies_1)
