@@ -1,4 +1,4 @@
-# microbit-dal-ext-kit と example のための各種メモ
+# microbit-dal-ext-kit と example のための各種ノート
 
 + [Home](Home-(ja))
 + [README (ext-kit)](README-(ext-kit)-(ja))
