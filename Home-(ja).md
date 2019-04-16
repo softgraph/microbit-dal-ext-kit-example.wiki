@@ -1,4 +1,4 @@
-# Wiki page for microbit-dal-ext-kit and example
+# microbit-dal-ext-kit と example に関する雑記
 
 + [Home](Home-(ja))
 + [README ext-kit](README-ext-kit-(ja))
