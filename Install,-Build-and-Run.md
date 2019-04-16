@@ -54,3 +54,5 @@ See below for the details.
 	+ App Mode '`T`' (Generic Transmitter mode using micro:bit only)
 	+ App Mode '`R`' (Generic Receiver mode using micro:bit only)
 	+ App Mode '`Z`' (Zip Halo mode using micro:bit and Kitronik's Zip Halo board)
+
+---
