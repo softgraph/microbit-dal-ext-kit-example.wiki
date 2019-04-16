@@ -14,14 +14,10 @@
 	+ [Install yotta and dependencies - Installation on Windows (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/#install-yotta-and-dependencies)
 	+ [Installing on Windows (yottabuild.org)](http://docs.yottabuild.org/#installing-on-windows)
 
----
-
 ## BBC micro:bit and micro:bit runtime
 
 + [Micro:bit Educational Foundation (microbit.org)](https://microbit.org)
 + [Introduction - micro:bit runtime (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/)
-
----
 
 ## Arm Mbed OS
 
