@@ -3,6 +3,10 @@
 
 You can build `microbit-dal-ext-kit` as a static library named `microbit-dal-ext-kit.a`, but usually it is built as a part of your executable like `microbit-dal-ext-kit-example`.
 
+See below for the details.
+
+---
+
 # microbit-dal-ext-kit-example
 
 ## Install Development Tools
