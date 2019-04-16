@@ -1,6 +1,7 @@
 
 + [Home](Home)
-+ [Overview](Overview)
++ [microbit-dal-ext-kit](microbit-dal-ext-kit)
++ [microbit-dal-ext-kit-example](microbit-dal-ext-kit-example)
 + [Install, Build and Run](Install,-Build-and-Run)
 + [External Resources](External-Resources)
 
@@ -8,6 +9,7 @@
 
 [日本語]
 + [ホーム](ホーム)
-+ [概要](概要)
++ [microbit-dal-ext-kit](microbit-dal-ext-kit)
++ [microbit-dal-ext-kit-example](microbit-dal-ext-kit-example)
 + [インストール・ビルド・実行](インストール・ビルド・実行)
 + [外部リソース](外部リソース)
