@@ -1,5 +1,5 @@
 
-# Wiki page for microbit-dal-ext-kit and microbit-dal-ext-kit-example
+# Wiki page for microbit-dal-ext-kit and example
 
 + [Home](Home)
 + [Overview](Overview)
