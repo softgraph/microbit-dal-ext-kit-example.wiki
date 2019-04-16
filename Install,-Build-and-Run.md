@@ -10,7 +10,7 @@ See below for the details.
 
 ## 1. Install Development Tools
 
-+ To install offline development tools, follow the instructions at [Yotta</b> (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains).
+Install offline development tools. For the details, see [Offline development tools - External Resources](External-Resources#offline-development-tools).
 
 ## 2. Install Required Targets and Modules
 
