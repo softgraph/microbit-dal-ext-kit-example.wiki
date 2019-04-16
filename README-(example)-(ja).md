@@ -1,4 +1,4 @@
-# microbit-dal-ext-kit-example
+# [microbit-dal-ext-kit-example]
 
 An example for using `microbit-dal-ext-kit`
 
