@@ -1,5 +1,3 @@
-# External Resources
-
 ## Build Environment
 
 + [Offline development tools (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/)
