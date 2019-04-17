@@ -20,7 +20,8 @@
 	`microbit-dal-ext-kit` の利用例
 
 + `microbit-dal-ext-kit` <br>
-	`microbit-dal` (別名 micro:bit runtime) を `microbit` と共に、または単独で使う C++ アプリケーションのためのコンポーネント・ユーティリティ集
+	`microbit-dal` (別名 micro:bit runtime) を使う C++ アプリケーションのためのコンポーネント・ユーティリティ集 <br>
+	`microbit` の併用も可能
 
 + `microbit-dal` <br>
 	The core set of drivers, mechanisms and types that make up the micro:bit runtime.

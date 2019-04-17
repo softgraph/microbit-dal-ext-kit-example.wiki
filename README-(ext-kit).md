@@ -50,7 +50,7 @@ MIT
 
 ### Wiki
 
-See also [Miscellaneous Notes for microbit-dal-ext-kit and example](https://github.com/softgraph/microbit-dal-ext-kit-example/wiki).
+See also [Miscellaneous notes for microbit-dal-ext-kit and example](https://github.com/softgraph/microbit-dal-ext-kit-example/wiki).
 
 ### Documentation
 
