@@ -28,10 +28,12 @@
 	`microbit` の併用も可能
 
 + `microbit-dal` <br>
-	The core set of drivers, mechanisms and types that make up the micro:bit runtime.
+	The core set of drivers, mechanisms and types that make up the micro:bit runtime. <br>
+	micro:bit runtime を構成する基本部分です。
 
 + `microbit` <br>
-	A collection of the commonly used components of the micro:bit runtime with a standard configuration, to provide an easy to use interface for programming the micro:bit in C/C++.
+	A collection of the commonly used components of the micro:bit runtime with a standard configuration, to provide an easy to use interface for programming the micro:bit in C/C++. <br>
+	micro:bit runtime を標準的な構成で利用する C/C++ 向けモジュールです。
 
 ### 非公式にサポートする拡張ボード・ハードウェアモジュール
 
