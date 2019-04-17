@@ -1,6 +1,6 @@
 # [microbit-dal-ext-kit]
 
-You can build `microbit-dal-ext-kit` as a static library named `microbit-dal-ext-kit.a`. However, usually it is built as a part of your executable like `microbit-dal-ext-kit-example`.
+You can build `microbit-dal-ext-kit` as a static library named `microbit-dal-ext-kit.a`, however, usually it is built as a part of your executable like `microbit-dal-ext-kit-example`.
 
 See below for the details.
 
@@ -45,7 +45,7 @@ Install offline development tools. For the details, see [Offline development too
 
 ## 4. Run Executable
 
-+ To flash the executable file to your micro:bit device, just copy the `combined.hex` file to the device mounted as a usb storage. Here is an example for Terminal on Mac OS.
++ To flash the executable file to your micro:bit device, just copy the `combined.hex` file to the device mounted as a usb storage. Here is an example for Terminal app on Mac OS.
 
 		$ cp build/bbc-microbit-classic-gcc/source/microbit-dal-ext-kit-example-combined.hex /Volumes/MICROBIT
 
