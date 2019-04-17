@@ -1,26 +1,26 @@
 # [microbit-dal-ext-kit-example]
 
-An example for using `microbit-dal-ext-kit`
+`microbit-dal-ext-kit` の利用例
 
-### Structure
+### 構造
 
 <table>
 <tr><td align="center"><code>microbit-dal-ext-kit-example</code></td></tr>
 <tr><td align="center"><code>microbit-dal-ext-kit</code></td></tr>
-<tr><td align="center"><code>microbit</code> and <code>microbit-dal</code> <br> (also known as micro:bit runtime)</td></tr>
+<tr><td align="center"><code>microbit</code>・<code>microbit-dal</code> <br> (別名 micro:bit runtime)</td></tr>
 <tr><td align="center">Arm Mbed OS</td></tr>
-<tr><td align="center">BBC micro:bit device</td></tr>
-<tr><td align="center">Extension board and/or Hardware module (optional)</td></tr>
-<tr><td align="center">Inputs/Outputs (optional)</td></tr>
+<tr><td align="center">BBC micro:bit デバイス</td></tr>
+<tr><td align="center">拡張ボード・ハードウェアモジュール (オプション)</td></tr>
+<tr><td align="center">入出力 (オプション)</td></tr>
 </table>
 
-### Module Outlines
+### モジュール概略
 
 + `microbit-dal-ext-kit-example` <br>
-	An example for using `microbit-dal-ext-kit`
+	`microbit-dal-ext-kit` の利用例
 
 + `microbit-dal-ext-kit` <br>
-	The set of components and utilities for C++ applications using `microbit-dal` (also known as micro:bit runtime) with or without `microbit`
+	`microbit-dal` (別名 micro:bit runtime) を `microbit` と共に、または単独で使う C++ アプリケーションのためのコンポーネント・ユーティリティ集
 
 + `microbit-dal` <br>
 	The core set of drivers, mechanisms and types that make up the micro:bit runtime.
@@ -28,24 +28,24 @@ An example for using `microbit-dal-ext-kit`
 + `microbit` <br>
 	A collection of the commonly used components of the micro:bit runtime with a standard configuration, to provide an easy to use interface for programming the micro:bit in C/C++.
 
-## License
+## ライセンス
 
 MIT
 
-## Resources
+## リソース
 
 ### Wiki
 
-See also [the wiki page for `microbit-dal-ext-kit` and `example`](https://github.com/softgraph/microbit-dal-ext-kit-example/wiki).
+[microbit-dal-ext-kit と example のための各種ノート](https://github.com/softgraph/microbit-dal-ext-kit-example/wiki) を参照ください。
 
-### Documentation
+### ドキュメント
 
-Run [Doxygen (doxygen.nl)](http://www.doxygen.nl) with `Doxyfile` in the project root to generate the documentation.
+ドキュメントを生成するには、プロジェクトルートの `Doxyfile` を使って [Doxygen (doxygen.jp)](http://www.doxygen.jp) を実行してください。
 
-The generated document contains both `microbit-dal-ext-kit-example` and `microbit-dal-ext-kit` if `microbit-dal-ext-kit` has been installed.
+`microbit-dal-ext-kit` が `yotta_modules` にインストールされている場合、生成されたドキュメントには `microbit-dal-ext-kit-example` と `microbit-dal-ext-kit` の両方が含まれます。
 
-### Required Modules
+### 必要なモジュール
 
-Module                 | URL
+モジュール               | URL
 ---------------------- | ---
 `microbit-dal-ext-kit` | https://github.com/softgraph/microbit-dal-ext-kit
