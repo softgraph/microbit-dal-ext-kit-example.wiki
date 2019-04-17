@@ -24,6 +24,8 @@ Install offline development tools. For the details, see [Offline development too
 		$ ls yotta_targets
 		bbc-microbit-classic-gcc  mbed-gcc
 
+	Please note the default target is set to `bbc-microbit-classic-gcc` by the project.
+
 + The other module files required for the module are automatically downloaded to `yotta_modules` directory as below.
 
 		$ ls yotta_modules
