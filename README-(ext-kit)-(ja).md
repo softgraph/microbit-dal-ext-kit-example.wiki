@@ -20,18 +20,18 @@
 
 ### モジュール概略
 
-+ `microbit-dal-ext-kit-example` <br>
++ [`microbit-dal-ext-kit-example` (github.com/softgraph)](https://github.com/softgraph/microbit-dal-ext-kit-example) <br>
 	`microbit-dal-ext-kit` の利用例
 
-+ `microbit-dal-ext-kit` <br>
++ [`microbit-dal-ext-kit` (github.com/softgraph)](https://github.com/softgraph/microbit-dal-ext-kit) <br>
 	`microbit-dal` (別名 micro:bit runtime) を使う C++ アプリケーションのためのコンポーネント・ユーティリティ集 <br>
 	`microbit` の併用も可能
 
-+ `microbit-dal` <br>
++ [`microbit-dal` (github.com/lancaster-university)](https://github.com/lancaster-university/microbit-dal) <br>
 	The core set of drivers, mechanisms and types that make up the micro:bit runtime. <br>
 	micro:bit runtime を構成する基本部分です。
 
-+ `microbit` <br>
++ [`microbit` (github.com/lancaster-university)](https://github.com/lancaster-university/microbit) <br>
 	A collection of the commonly used components of the micro:bit runtime with a standard configuration, to provide an easy to use interface for programming the micro:bit in C/C++. <br>
 	micro:bit runtime を標準的な構成で利用する C/C++ 向けモジュールです。
 
