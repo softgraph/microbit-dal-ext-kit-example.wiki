@@ -1,4 +1,4 @@
-# [microbit-dal-ext-kit]
+# microbit-dal-ext-kit
 
 `microbit-dal` (別名 micro:bit runtime) を使う C++ アプリケーションのためのコンポーネント・ユーティリティ集
 
