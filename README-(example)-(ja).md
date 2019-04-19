@@ -43,7 +43,7 @@ MIT
 
 ### ドキュメント
 
-ドキュメントを生成するには、プロジェクトルートの `Doxyfile` を使って [Doxygen (doxygen.jp)](http://www.doxygen.jp) を実行してください。
+ドキュメントを生成するには、プロジェクトルートの `Doxyfile` を使って [Doxygen (doxygen.nl)](http://www.doxygen.nl/download.html#latestsrc) を実行してください。Doxygen version 1.8.0 以上が必要です。
 
 `microbit-dal-ext-kit` が `yotta_modules` にインストールされている場合、生成されたドキュメントには `microbit-dal-ext-kit-example` と `microbit-dal-ext-kit` の両方が含まれます。
 

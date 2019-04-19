@@ -57,7 +57,7 @@ MIT
 
 ### ドキュメント
 
-ドキュメントを生成するには、プロジェクトルートの `Doxyfile` を使って [Doxygen (doxygen.jp)](http://www.doxygen.jp) を実行してください。
+ドキュメントを生成するには、プロジェクトルートの `Doxyfile` を使って [Doxygen (doxygen.nl)](http://www.doxygen.nl/download.html#latestsrc) を実行してください。Doxygen version 1.8.0 以上が必要です。
 
 ### 利用例
 
