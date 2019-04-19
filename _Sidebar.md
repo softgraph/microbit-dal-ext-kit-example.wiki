@@ -6,7 +6,7 @@
 
 ---
 
-[日本語]
+[日本語版]
 + [Home](Home-(ja))
 + [README (ext-kit)](README-(ext-kit)-(ja))
 + [README (example)](README-(example)-(ja))
