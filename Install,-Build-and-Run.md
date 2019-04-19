@@ -4,8 +4,6 @@ You can build `microbit-dal-ext-kit` as a static library named `microbit-dal-ext
 
 See below for the details.
 
----
-
 # microbit-dal-ext-kit-example
 
 ## 1. Install Development Tools
