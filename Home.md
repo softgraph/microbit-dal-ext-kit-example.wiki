@@ -5,5 +5,7 @@
 + [Install, Build and Run](Install,-Build-and-Run)
 + [External Resources](External-Resources)
 
+<br>
+
 + [Code (microbit-dal-ext-kit)](../../microbit-dal-ext-kit)
 + [Code (microbit-dal-ext-kit-example)](../../microbit-dal-ext-kit-example)
