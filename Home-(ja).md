@@ -4,3 +4,6 @@
 + [README (microbit-dal-ext-kit-example)](README-(example)-(ja))
 + [インストール・ビルド・実行](インストール・ビルド・実行)
 + [外部リソース](外部リソース)
+
++ [Code (microbit-dal-ext-kit)](../../microbit-dal-ext-kit)
++ [Code (microbit-dal-ext-kit-example)](../../microbit-dal-ext-kit-example)
