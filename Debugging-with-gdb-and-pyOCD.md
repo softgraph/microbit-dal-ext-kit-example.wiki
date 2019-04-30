@@ -33,7 +33,7 @@
 
 For the general topics regarding debugger, see also [Debugging with gdb, pyOCD and VS Code - External Resources](External-Resources#debugging-with-gdb-pyocd-and-vs-code).
 
-## Hints for Customization
+## Hints for Customizing `launch.json`
 
 + Configuring `launch.json` for C/C++ debugging
 	+ https://github.com/Microsoft/vscode-cpptools/blob/master/launch.md
@@ -47,6 +47,6 @@ For the general topics regarding debugger, see also [Debugging with gdb, pyOCD a
 	+ arm-none-eabi-gdb
 	+ pyocd
 
-+ If you are in trouble with VS Code and `.vscode/launch.json`, verify gdb and pyOCD behavior without VS Code. The following note would be a good guide for you.
++ If you are in trouble with VS Code and `launch.json`, verify gdb and pyOCD behavior without VS Code. The following note would be a good guide for you.
 	+ Debugging with pyOCD!
 		+ https://os.mbed.com/users/maclobdell/notebook/debugging-with-pyocd
