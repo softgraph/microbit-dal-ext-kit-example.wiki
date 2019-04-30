@@ -6,6 +6,7 @@
 <br>
 
 + [インストール・ビルド・実行](インストール・ビルド・実行)
++ [Debugging with gdb and pyOCD on VS Code Debugger UI](Debugging-with-gdb-and-pyOCD)
 + [外部リソース](外部リソース)
 
 <br>

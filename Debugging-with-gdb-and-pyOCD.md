@@ -1,0 +1,50 @@
+# Debugging with gdb and pyOCD on VS Code Debugger UI
+
+## System Structure and Requirements
+
++ Visual Studio Code (as a debugger UI)
+	+ https://code.visualstudio.com
+
++ C/C++ for Visual Studio Code
+	+ A VS Code extension for debugging with C/C++ source code
+	+ https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
+
++ arm-none-eabi-gdb
+	+ A generic debugger with MI (Machine Interface)
+	+ Included in arm-none-eabi-gcc toolchain
+
++ pyOCD
+	+ A debug server supporting Arm Cortex-M microcontrollers
+	+ https://github.com/mbedmicro/pyOCD
+
++ The debug target (micro:bit device)
+	+ Connected via USB
+
+## About `.vscode/launch.json`
+
++ `.vscode/launch.json` is a configuration file used by VS Code for debugging.
+
+## Instructions to Start Debugging
+
+1. Flash `microbit-dal-ext-kit-example-combined.hex` file to the device.
+2. Launch VS Code and open the project root folder (`microbit-dal-ext-kit-example`).
+3. Select Start Debugging (F5) to start a debug session.
+4. The debugger automatically stops at funciton main().
+
+## Hints for Customization
+
++ Configuring `launch.json` for C/C++ debugging
+	+ https://github.com/Microsoft/vscode-cpptools/blob/master/launch.md
+
++ The list of options available in `launch.json`
+	+ https://github.com/Microsoft/MIEngine/blob/master/src/MICore/LaunchOptions.xsd
+
+## Troubleshooting
+
++ If the debugger does not stop at function main() after starting the debug session, kill the following processes and try again.
+	+ arm-none-eabi-gdb
+	+ pyocd
+
++ If you are in trouble with VS Code and `.vscode/launch.json`, verify gdb and pyOCD behavior without VS Code. The following note would be a good guide for you.
+	+ Debugging with pyOCD!
+		+ https://os.mbed.com/users/maclobdell/notebook/debugging-with-pyocd
