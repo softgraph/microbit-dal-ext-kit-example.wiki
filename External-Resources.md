@@ -38,6 +38,12 @@
 
 # Debugging with gdb and pyOCD on VS Code Debugger UI
 
+### Visual Studio Code
+
++ [Visual Studio Code (code.visualstudio.com)](https://code.visualstudio.com)
++ [Debugging (code.visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
++ [Launch configurations (code.visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations)
+
 ### The Visual Studio MI Debug Engine
 
 + [MIEngine (github.com/Microsoft)](https://github.com/Microsoft/MIEngine)
