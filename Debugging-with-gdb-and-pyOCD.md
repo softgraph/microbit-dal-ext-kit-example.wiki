@@ -31,6 +31,8 @@
 3. Select Start Debugging (F5) to start a debug session.
 4. The debugger automatically stops at funciton main().
 
+See also [Debugging with gdb, pyOCD and VS Code - External Resources](External-Resources#debugging-with-gdb-pyocd-and-vs-code)
+
 ## Hints for Customization
 
 + Configuring `launch.json` for C/C++ debugging
