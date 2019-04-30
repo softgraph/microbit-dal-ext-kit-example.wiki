@@ -36,7 +36,7 @@
 
 + [BBC micro:bit (os.mbed.com)](https://os.mbed.com/platforms/Microbit/)
 
-# Debugging with gdb and pyOCD on VS Code Debugger UI
+# Debugging with gdb, pyOCD and VS Code
 
 ### Visual Studio Code
 
