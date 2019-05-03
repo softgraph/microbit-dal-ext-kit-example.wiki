@@ -2,7 +2,7 @@
 + [README (ext-kit)](README-(ext-kit))
 + [README (example)](README-(example))
 + [Install, Build and Run](Install,-Build-and-Run)
-+ [Debugging with gdb and pyOCD on VS Code debugger UI](Debugging-with-gdb-and-pyOCD-on-VS-Code-debugger-UI)
++ [Debugging with gdb and pyOCD (using VS Code debugger UI)](Debugging-with-gdb-and-pyOCD-(using-VS-Code-debugger-UI))
 + [External Resources](External-Resources)
 
 ---
@@ -12,5 +12,5 @@
 + [README (ext-kit)](README-(ext-kit)-(ja))
 + [README (example)](README-(example)-(ja))
 + [インストール・ビルド・実行](インストール・ビルド・実行)
-+ [gdb と pyOCD による VS Code debugger UI 上でのデバッグ](gdb-と-pyOCD-による-VS-Code-debugger-UI-上でのデバッグ)
++ [gdb と pyOCD によるデバッグ (VS Code debugger UI 利用)](gdb-と-pyOCD-によるデバッグ-(VS-Code-debugger-UI-利用))
 + [外部リソース](外部リソース)
