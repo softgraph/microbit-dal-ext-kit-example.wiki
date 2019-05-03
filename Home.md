@@ -8,7 +8,7 @@
 ## Notes
 
 + [Install, Build and Run](Install,-Build-and-Run)
-+ [Debugging with gdb and pyOCD on VS Code debugger UI](Debugging-with-gdb-and-pyOCD)
++ [Debugging with gdb and pyOCD on VS Code debugger UI](Debugging-with-gdb-and-pyOCD-on-VS-Code-debugger-UI)
 
 ## Repositories
 
