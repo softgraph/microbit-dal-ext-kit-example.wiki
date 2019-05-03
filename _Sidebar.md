@@ -12,5 +12,5 @@
 + [README (ext-kit)](README-(ext-kit)-(ja))
 + [README (example)](README-(example)-(ja))
 + [インストール・ビルド・実行](インストール・ビルド・実行)
-+ [VS Code debugger UI 上での gdb と pyOCD によるデバッグ](VS-Code-debugger-UI-上での-gdb-と-pyOCD-によるデバッグ)
++ [gdb と pyOCD による VS Code debugger UI 上でのデバッグ](gdb-と-pyOCD-による-VS-Code-debugger-UI-上でのデバッグ)
 + [外部リソース](外部リソース)
