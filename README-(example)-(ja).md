@@ -4,15 +4,22 @@
 
 ### 構造
 
-<table>
-<tr><td align="center"><code>microbit-dal-ext-kit-example</code></td></tr>
-<tr><td align="center"><code>microbit-dal-ext-kit</code></td></tr>
-<tr><td align="center"><code>microbit</code>・<code>microbit-dal</code> <br> (別名 micro:bit runtime)</td></tr>
-<tr><td align="center">Arm Mbed OS</td></tr>
-<tr><td align="center">BBC micro:bit デバイス</td></tr>
-<tr><td align="center">拡張ボード・ハードウェアモジュール (オプション)</td></tr>
-<tr><td align="center">入出力 (オプション)</td></tr>
-</table>
+<table><tr><td align="center">
+	<code>microbit-dal-ext-kit-example</code>
+</td></tr><tr><td align="center">
+	<code>microbit-dal-ext-kit</code>
+</td></tr><tr><td align="center">
+	<code>microbit</code>・<code>microbit-dal</code> <br>
+	(別名 micro:bit runtime)
+</td></tr><tr><td align="center">
+	Arm Mbed OS
+</td></tr><tr><td align="center">
+	BBC micro:bit デバイス
+</td></tr><tr><td align="center">
+	拡張ボード・ハードウェアモジュール (オプション)
+</td></tr><tr><td align="center">
+	入出力 (オプション)
+</td></tr></table>
 
 ### モジュール概略
 
