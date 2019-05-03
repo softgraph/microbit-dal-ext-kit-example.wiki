@@ -1,5 +1,3 @@
-# Debugging with gdb and pyOCD on VS Code debugger UI
-
 ## Debug System Structure
 
 <table><tr><td align="center">
