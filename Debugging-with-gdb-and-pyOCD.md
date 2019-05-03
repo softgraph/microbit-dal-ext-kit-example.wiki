@@ -1,8 +1,26 @@
 # Debugging with gdb and pyOCD on VS Code debugger UI
 
-## System Structure and Requirements
+## Debug System Structure
 
-+ Visual Studio Code (as a debugger UI)
+<table><tr><td align="center">
+	Visual Studio Code <br>
+	(as a debugger UI)
+</td></tr><tr><td align="center">
+	 C/C++ for Visual Studio Code
+</td></tr><tr><td align="center">
+	<code>arm-none-eabi-gdb</code>
+</td></tr><tr><td align="center">
+	<code>pyOCD</code>
+</td></tr><tr><td align="center">
+	USB
+</td></tr><tr><td align="center">
+	The debug target <br>
+	(micro:bit device)
+</td></tr></table>
+
+## Module Outlines
+
++ Visual Studio Code (VS Code)
 	+ https://code.visualstudio.com
 
 + C/C++ for Visual Studio Code
@@ -17,16 +35,14 @@
 	+ A debug server supporting Arm Cortex-M microcontrollers
 	+ https://github.com/mbedmicro/pyOCD
 
-+ The debug target (micro:bit device)
-	+ Connected via USB
-
 ## About `.vscode/launch.json`
 
 + `.vscode/launch.json` is a configuration file used by VS Code for debugging.
 
 ## Instructions to Start Debugging
 
-1. Build the executable suitable for debugging using `yotta build --debug-build` or `yt build -d` command.
+1. Build the executable suitable for debugging using the following commands.
+	+ `yotta build --debug-build` (or `yt build -d`)
 1. Flash the `combined.hex` file (`microbit-dal-ext-kit-example-combined.hex`) to the device.
 1. Launch VS Code and open the project root folder (`microbit-dal-ext-kit-example`).
 1. Select Start Debugging (F5) to start a debug session using `.vscode/launch.json`.
@@ -48,6 +64,7 @@ For the general topics regarding debugger, see also [Debugging with gdb, pyOCD a
 	+ arm-none-eabi-gdb
 	+ pyocd
 
-+ If you are in trouble with VS Code and `launch.json`, verify gdb and pyOCD behavior without VS Code. The following note would be a good guide for you.
++ If you are in trouble with VS Code and `launch.json`, verify gdb and pyOCD behavior without VS Code. <br>
+  The following note would be a good guide for you.
 	+ Debugging with pyOCD!
 		+ https://os.mbed.com/users/maclobdell/notebook/debugging-with-pyocd
