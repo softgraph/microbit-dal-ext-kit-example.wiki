@@ -27,9 +27,14 @@
 1. Flashing
 	+ [Flash your micro:bit - Installation on Windows (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/#flash-your-microbit)
 
-# BBC micro:bit and micro:bit runtime
+# BBC micro:bit
 
 + [Micro:bit Educational Foundation (microbit.org)](https://microbit.org)
++ [Updating your micro:bit firmware (microbit.org)](https://microbit.org/guide/firmware/)
++ [Reset the micro:bit to factory defaults (microbit.org)](https://support.microbit.org/support/solutions/articles/19000021613-reset-the-micro-bit-to-factory-defaults)
+
+# micro:bit runtime
+
 + [Introduction - micro:bit runtime (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/)
 
 # Arm Mbed OS
