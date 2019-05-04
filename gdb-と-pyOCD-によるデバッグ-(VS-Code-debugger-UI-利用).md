@@ -50,7 +50,7 @@
 1. On VS Code, select `Debug` -> `Start Debugging (F5)` to start a debug session using `.vscode/launch.json`.
 1. The debugger automatically stops at funciton main().
 
-For the general topics regarding debugger, see also [Debugging with gdb, pyOCD and VS Code - External Resources](外部リソース#gdb-と-pyocd-vs-code-によるデバッグ).
+For the general topics regarding debugger, see also [gdb と pyOCD, VS Code によるデバッグ - 外部リソース](外部リソース#gdb-と-pyocd-vs-code-によるデバッグ).
 
 ## Hints for Customizing `launch.json`
 
