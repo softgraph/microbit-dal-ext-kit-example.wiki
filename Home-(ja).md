@@ -8,7 +8,7 @@
 ## ノート
 
 + [インストール・ビルド・実行](インストール・ビルド・実行)
-+ [gdb と pyOCD によるデバッグ (VS Code debugger UI 利用)](gdb-と-pyOCD-によるデバッグ-(VS-Code-debugger-UI-利用))
++ [gdb と pyOCD, VS Code によるデバッグ](gdb-と-pyOCD,--VS-Code-によるデバッグ)
 
 ## リポジトリ
 
