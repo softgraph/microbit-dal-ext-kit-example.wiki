@@ -2,7 +2,7 @@
 + [README (ext-kit)](README-(ext-kit))
 + [README (example)](README-(example))
 + [Install, Build and Run](Install,-Build-and-Run)
-+ [Debugging with gdb, pyOCD and VS Code debugger](Debugging-with-gdb,-pyOCD-and-VS-Code-debugger)
++ [Debugging with gdb, pyOCD and VS Code](Debugging-with-gdb,-pyOCD-and-VS-Code)
 + [External Resources](External-Resources)
 
 ---
