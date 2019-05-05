@@ -4,6 +4,8 @@ You can build `microbit-dal-ext-kit` as a static library named `microbit-dal-ext
 
 See below for the details.
 
+---
+
 # microbit-dal-ext-kit-example
 
 ## 1. Install Development Tools
@@ -56,3 +58,6 @@ Install offline development tools. For the details, see [Offline development too
 	+ App Mode '`Z`' (Zip Halo mode using micro:bit and Kitronik's Zip Halo board)
 
 ---
+
+# External Resources
+
