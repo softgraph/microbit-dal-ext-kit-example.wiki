@@ -1,3 +1,5 @@
+# External Resources
+
 # Debugging with gdb, pyOCD and VS Code
 
 ### Visual Studio Code
