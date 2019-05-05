@@ -45,7 +45,7 @@ Install offline development tools. For the details, see [Offline Development Too
 
 ### 4. Run Executable
 
-+ To flash the executable file to your micro:bit device, just copy the `combined.hex` file to the device mounted as a usb storage. Here is an example for Terminal app on Mac OS.
++ To flash the executable file to your micro:bit device, just copy the `combined.hex` file to the device mounted as a usb storage named `MICROBIT `. Here is an example for Terminal app on Mac OS.
 
 		$ cp build/bbc-microbit-classic-gcc/source/microbit-dal-ext-kit-example-combined.hex /Volumes/MICROBIT
 
