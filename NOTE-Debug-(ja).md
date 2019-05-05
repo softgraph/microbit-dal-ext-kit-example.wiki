@@ -1,10 +1,10 @@
 # gdb と pyOCD, VS Code によるデバッグ
 
-## Debug System Structure
+## デバッグシステムの構成
 
 <table><tr><td align="center">
 	Visual Studio Code <br>
-	(as a debugger UI)
+	(デバッガ UI として)
 </td></tr><tr><td align="center">
 	 C/C++ for Visual Studio Code
 </td></tr><tr><td align="center">
@@ -14,62 +14,62 @@
 </td></tr><tr><td align="center">
 	USB
 </td></tr><tr><td align="center">
-	The debug target <br>
+	デバッグターゲット <br>
 	(micro:bit device)
 </td></tr></table>
 
-## Module Outlines
+## モジュール概略
 
 + Visual Studio Code (VS Code)
 	+ https://code.visualstudio.com
 
 + C/C++ for Visual Studio Code
-	+ A VS Code extension for debugging with C/C++ source code
+	+ C/C++ ソースコードによるデバッグのための VS Code 拡張
 	+ https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
 
 + arm-none-eabi-gdb
-	+ A generic debugger with MI (Machine Interface)
+	+ MI (Machine Interface) をサポートする汎用デバッガ
 	+ Included in arm-none-eabi-gcc toolchain
 
 + pyOCD
-	+ A debug server supporting Arm Cortex-M microcontrollers
+	+ Arm Cortex-M マイクロコントローラーをサポートするデバッグサーバ
 	+ https://github.com/mbedmicro/pyOCD
 
 ## About `.vscode/launch.json`
 
-+ `.vscode/launch.json` is a configuration file used by VS Code for debugging.
++ `.vscode/launch.json` は VS Code によって利用されるデバッグのためのコンフィグレーションファイルです。
 
 ## Instructions to Start Debugging
 
-1. Build the executable suitable for debugging using the following commands.
-	+ `yotta build --debug-build` (or `yt build -d`)
+1. 次のコマンドでデバッグに適した実行可能ファイルをビルドします。
+	+ `yotta build --debug-build` (または `yt build -d`)
 
-   Note that the following file is required to suppress the compile error of `nrf51-sdk` for a debug build.
+	次のファイルは、デバッグ用のビルドにおける `nrf51-sdk` のコンパイルエラーを抑止するために必要です。
 	+ `source/suppress-errors.nrf51-sdk.cmake`
 
-1. Flash the `combined.hex` file (`microbit-dal-ext-kit-example-combined.hex`) to the device.
-1. Launch VS Code and open the project root folder (`microbit-dal-ext-kit-example`).
-1. On VS Code, select `Debug` -> `Start Debugging (F5)` to start a debug session using `.vscode/launch.json`.
-1. The debugger automatically stops at funciton main().
+1. `combined.hex` ファイル (`microbit-dal-ext-kit-example-combined.hex`) をデバイスに書き込みます。
+1. VS Code を起動し、プロジェクトの root フォルダ (`microbit-dal-ext-kit-example`) を開きます。
+1. VS Code で `Debug` -> `Start Debugging (F5)` を選択し、`.vscode/launch.json` を使ったデバグセッションを開始します。
+1. デバッガは自動的に関数 `main()` で停止します。
 
-For the general topics regarding debugger, see also [gdb と pyOCD, VS Code によるデバッグ - 外部リソース](外部リソース#gdb-と-pyocd-vs-code-によるデバッグ).
+デバッガに関する一般的な話題については [外部リソース](#外部リソース) を参照してください。
 
-## Hints for Customizing `launch.json`
+## `launch.json` をカスタマイズするためのヒント
 
 + Configuring `launch.json` for C/C++ debugging
 	+ https://github.com/Microsoft/vscode-cpptools/blob/master/launch.md
 
-+ The list of options available in `launch.json`
++ `launch.json` で利用可能なオプションの一覧
 	+ https://github.com/Microsoft/MIEngine/blob/master/src/MICore/LaunchOptions.xsd
 
-## Troubleshooting
+## トラブルシューティング
 
-+ If the debugger does not stop at function main() after starting the debug session, kill the following processes and try again.
++ デバッグセッションの開始後、デバッガが関数 `main()` で停止しない場合は、次のプロセスを kill してから再試行してください。
 	+ arm-none-eabi-gdb
 	+ pyocd
 
-+ If you are in trouble with VS Code and `launch.json`, verify gdb and pyOCD behavior without VS Code. <br>
-  The following note would be a good guide for you.
++ VS Code と `launch.json` でうまく行かない場合、VS Code を使わず gdb と pyOCD の動作をチェックしてください。<br>
+  次のノートが参考になると思います。
 	+ Debugging with pyOCD!
 		+ https://os.mbed.com/users/maclobdell/notebook/debugging-with-pyocd
 

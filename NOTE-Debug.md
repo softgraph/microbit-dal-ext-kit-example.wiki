@@ -50,9 +50,9 @@
 1. Flash the `combined.hex` file (`microbit-dal-ext-kit-example-combined.hex`) to the device.
 1. Launch VS Code and open the project root folder (`microbit-dal-ext-kit-example`).
 1. On VS Code, select `Debug` -> `Start Debugging (F5)` to start a debug session using `.vscode/launch.json`.
-1. The debugger automatically stops at funciton main().
+1. The debugger automatically stops at funciton `main()`.
 
-For the general topics regarding debugger, see also [Debugging with gdb, pyOCD and VS Code - External Resources](External-Resources#debugging-with-gdb-pyocd-and-vs-code).
+For the general topics regarding debugger, see also [External Resources](#external-resources).
 
 ## Hints for Customizing `launch.json`
 
@@ -64,7 +64,7 @@ For the general topics regarding debugger, see also [Debugging with gdb, pyOCD a
 
 ## Troubleshooting
 
-+ If the debugger does not stop at function main() after starting the debug session, kill the following processes and try again.
++ If the debugger does not stop at function `main()` after starting the debug session, kill the following processes and try again.
 	+ arm-none-eabi-gdb
 	+ pyocd
 
