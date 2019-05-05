@@ -8,6 +8,7 @@
 ## Notes
 
 + [Install, Build and Run](Install,-Build-and-Run)
++ [Offline development tools](Offline-development-tools)
 + [Debugging with gdb, pyOCD and VS Code debugger](Debugging-with-gdb,-pyOCD-and-VS-Code-debugger)
 
 ## Repositories
