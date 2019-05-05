@@ -1,3 +1,5 @@
+# gdb と pyOCD, VS Code によるデバッグ
+
 ## Debug System Structure
 
 <table><tr><td align="center">
@@ -70,3 +72,6 @@ For the general topics regarding debugger, see also [gdb と pyOCD, VS Code に�
   The following note would be a good guide for you.
 	+ Debugging with pyOCD!
 		+ https://os.mbed.com/users/maclobdell/notebook/debugging-with-pyocd
+
+# External Resources
+
