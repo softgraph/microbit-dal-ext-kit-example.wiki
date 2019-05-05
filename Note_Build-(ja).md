@@ -1,16 +1,18 @@
-# microbit-dal-ext-kit
+# インストール・ビルド・実行
+
+## microbit-dal-ext-kit
 
 `microbit-dal-ext-kit` はスタティックライブラリ (`microbit-dal-ext-kit.a`) としてビルドすることもできますが、通常は `microbit-dal-ext-kit-example` などの実行可能ファイルの一部としてビルドされます。
 
 詳細は以下を参照ください。
 
-# microbit-dal-ext-kit-example
+## microbit-dal-ext-kit-example
 
-## 1. 開発ツールのインストール
+### 1. 開発ツールのインストール
 
 オフライン開発ツールをインストールしてください。詳細は [オフライン開発ツール - 外部リソース](外部リソース#オフライン開発ツール) を参照ください。
 
-## 2. 必要なターゲットとモジュールのインストール
+### 2. 必要なターゲットとモジュールのインストール
 
 + ビルドを開始する前に次の yotta コマンド (`yotta` または `yt` で始まります) を `microbit-dal-ext-kit-example` のプロジェクトルートで実行してください。
 
@@ -29,7 +31,7 @@
 		$ ls yotta_modules
 		ble  ble-nrf51822  mbed-classic  microbit  microbit-dal  microbit-dal-ext-kit  nrf51-sdk
 
-## 3. 実行可能ファイルのビルド
+### 3. 実行可能ファイルのビルド
 
 + 全てのモジュールと実行可能ファイルをビルドするには次の yotta コマンドを `microbit-dal-ext-kit-example` のプロジェクトルートで実行してください。
 
@@ -41,7 +43,7 @@
 		$ ls build/bbc-microbit-classic-gcc/source/microbit-dal-ext-kit-example-combined.hex
 		build/bbc-microbit-classic-gcc/source/microbit-dal-ext-kit-example-combined.hex
 
-## 4. 実行
+### 4. 実行
 
 + 実行可能ファイルを micro:bit デバイスに書き込むのは `combined.hex` ファイルを USB ストレージとしてマウントされたデバイスにコピーするだけです。次は Mac OS の ターミナル アプリでの操作例です。
 
@@ -55,4 +57,5 @@
 	+ App Mode '`R`' (Generic Receiver モード、micro:bit のみを利用)
 	+ App Mode '`Z`' (Zip Halo モード、micro:bit と Kitronik Zip Halo ボードを利用)
 
----
+# External Resources
+
