@@ -6,7 +6,7 @@ Miscellaneous notes for microbit-dal-ext-kit and example
 + [README (example)](README-(example))
 + [Install, Build and Run](NOTE-Build)
 + [Debugging with gdb, pyOCD and VS Code](NOTE-Debug)
-+ [External Resources](MISC-Resources)
++ [External Resources](RES-External)
 
 ---
 
@@ -18,4 +18,4 @@ microbit-dal-ext-kit と example のための各種ノート
 + [README (example)](README-(example)-(ja))
 + [インストール・ビルド・実行](NOTE-Build-(ja))
 + [gdb と pyOCD, VS Code によるデバッグ](NOTE-Debug-(ja))
-+ [外部リソース](MISC-Resources-(ja))
++ [外部リソース](RES-External-(ja))

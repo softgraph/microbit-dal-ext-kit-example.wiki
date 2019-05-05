@@ -45,7 +45,7 @@
 
 ### 4. 実行
 
-+ 実行可能ファイルを micro:bit デバイスに書き込むのは `combined.hex` ファイルを USB ストレージとしてマウントされたデバイスにコピーするだけです。次は Mac OS の ターミナル アプリでの操作例です。
++ 実行可能ファイルを micro:bit デバイスに書き込むのは `combined.hex` ファイルを `MICROBIT` という名前の USB ストレージとしてマウントされたデバイスにコピーするだけです。次は Mac OS の ターミナル アプリでの操作例です。
 
 		$ cp build/bbc-microbit-classic-gcc/source/microbit-dal-ext-kit-example-combined.hex /Volumes/MICROBIT
 

@@ -15,6 +15,6 @@
 + [microbit-dal-ext-kit](../../microbit-dal-ext-kit)
 + [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example)
 
-## 外部リソース
+## リソース
 
-+ [外部リソース](MISC-Resources-(ja))
++ [外部リソース](RES-External-(ja))
