@@ -10,7 +10,7 @@ See below for the details.
 
 ### 1. Install Development Tools
 
-Install offline development tools. For the details, see [Offline development tools - External Resources](External-Resources#offline-development-tools).
+Install offline development tools. For the details, see [Offline Development Tools](#offline-development-tools).
 
 ### 2. Install Required Targets and Modules
 

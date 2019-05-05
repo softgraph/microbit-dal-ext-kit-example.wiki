@@ -73,30 +73,29 @@ For the general topics regarding debugger, see also [Debugging with gdb, pyOCD a
 	+ Debugging with pyOCD!
 		+ https://os.mbed.com/users/maclobdell/notebook/debugging-with-pyocd
 
-## External Resources
+# External Resources
 
-### Visual Studio Code
+## Visual Studio Code
 
 + [Visual Studio Code (code.visualstudio.com)](https://code.visualstudio.com)
 + [Debugging (code.visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
 + [Launch configurations (code.visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations)
 
-### C/C++ for Visual Studio Code
+## C/C++ for Visual Studio Code
 
 + [vscode-cpptools (github.com/Microsoft)](https://github.com/Microsoft/vscode-cpptools)
 + [Configuring launch.json for C/C++ debugging (github.com/Microsoft)](https://github.com/Microsoft/vscode-cpptools/blob/master/launch.md)
 
-### The Visual Studio MI Debug Engine
+## The Visual Studio MI Debug Engine
 
 + [MIEngine (github.com/Microsoft)](https://github.com/Microsoft/MIEngine)
 
-### The GDB/MI Interface
+## The GDB/MI Interface
 
 + [Debugging with GDB (sourceware.org/gdb)](https://sourceware.org/gdb/onlinedocs/gdb/index.html)
 + [The GDB/MI Interface (sourceware.org/gdb)](https://sourceware.org/gdb/onlinedocs/gdb/GDB_002fMI.html)
 
-### pyOCD
+## pyOCD
 
 + [pyOCD (github.com/mbedmicro)](https://github.com/mbedmicro/pyOCD)
 + [Debugging with pyOCD! (os.mbed.com/users/maclobdell)](https://os.mbed.com/users/maclobdell/notebook/debugging-with-pyocd)
-
