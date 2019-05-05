@@ -1,4 +1,4 @@
-# Offline development tools
+# Offline Development Tools
 
 ## Mac OS X
 1. Installing yotta and dependencies
