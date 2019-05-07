@@ -32,7 +32,7 @@
 	+ Included in arm-none-eabi-gcc toolchain
 
 + pyOCD
-	+ A debug server supporting Arm Cortex-M microcontrollers with CMSIS-DAP firmware
+	+ A debug server to debug an Arm Cortex-M microcontroller via CMSIS-DAP
 	+ https://github.com/mbedmicro/pyOCD
 
 ## About `.vscode/launch.json`
