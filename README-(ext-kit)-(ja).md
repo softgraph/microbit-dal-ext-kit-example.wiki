@@ -61,7 +61,7 @@ MIT
 
 ### Wiki
 
-[microbit-dal-ext-kit と example のための各種ノート](https://github.com/softgraph/microbit-dal-ext-kit-example/wiki/Home-(ja)) を参照ください。
+[microbit-dal-ext-kit と example のためのノート](https://github.com/softgraph/microbit-dal-ext-kit-example/wiki/Home-(ja)) を参照ください。
 
 ### ドキュメント
 
