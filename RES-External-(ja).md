@@ -25,5 +25,5 @@
 
 ## 他ページの外部リソース
 
-+ [Install, Build and Run](NOTE-Build-(ja)#外部リソース)
-+ [Debugging with gdb, pyOCD and VS Code](NOTE-Debug-(ja)#外部リソース)
++ [インストール・ビルド・実行](NOTE-Build-(ja)#外部リソース)
++ [gdb と pyOCD, VS Code によるデバッグ](NOTE-Debug-(ja)#外部リソース)
