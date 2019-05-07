@@ -100,6 +100,7 @@ For the general topics regarding debugger, see also [External Resources](#extern
 + [pyOCD (github.com/mbedmicro)](https://github.com/mbedmicro/pyOCD)
 + [Debugging with pyOCD! (os.mbed.com/users/maclobdell)](https://os.mbed.com/users/maclobdell/notebook/debugging-with-pyocd)
 
-## CMSIS-DAP (Cortex Microcontroller Software Interface Standard - Debug Access Port)
+## CMSIS-DAP and DAPlink
 
-+ [CMSIS-DAP (keil.com)](http://www.keil.com/pack/doc/CMSIS/DAP/html/index.html)
++ [DAPlink and the USB interface (microbit.org)](https://tech.microbit.org/software/daplink-interface/)
++ [CMSIS-DAP (Cortex Microcontroller Software Interface Standard - Debug Access Port) (keil.com)](http://www.keil.com/pack/doc/CMSIS/DAP/html/index.html)
