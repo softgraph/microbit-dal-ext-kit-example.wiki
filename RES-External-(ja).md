@@ -11,7 +11,11 @@
 ### micro:bit ファームウェアファイル (USB ストレージ MAINTENANCE にドロップ)
 + [Updating your micro:bit firmware (microbit.org)](https://microbit.org/guide/firmware/)
 
-## micro:bit runtime
+### micro:bit developer community
+
++ [micro:bit developer community (microbit.org)](https://tech.microbit.org)
+
+### micro:bit runtime ドキュメント
 
 + [Introduction - micro:bit runtime (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/)
 
