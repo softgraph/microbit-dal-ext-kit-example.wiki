@@ -22,3 +22,8 @@
 ## Arm Mbed OS
 
 + [BBC micro:bit (os.mbed.com)](https://os.mbed.com/platforms/Microbit/)
+
+## Other pages with External Resources
+
++ [Install, Build and Run](NOTE-Build#external-resources)
++ [Debugging with gdb, pyOCD and VS Code](NOTE-Debug#external-resources)
