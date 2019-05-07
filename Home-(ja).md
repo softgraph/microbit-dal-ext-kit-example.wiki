@@ -1,4 +1,4 @@
-# microbit-dal-ext-kit と example のための各種ノート
+# microbit-dal-ext-kit と example のためのノート
 
 ## README
 
