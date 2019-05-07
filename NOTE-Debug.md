@@ -103,6 +103,5 @@ For the general topics regarding debugger, see also [External Resources](#extern
 ## CMSIS-DAP and DAPlink
 
 + [DAPlink and the USB interface (microbit.org)](https://tech.microbit.org/software/daplink-interface/)
-+ [CMSIS-DAP (Cortex Microcontroller Software Interface Standard - Debug Access Port) (keil.com)](http://www.keil.com/pack/doc/CMSIS/DAP/html/index.html)
 + [DAPLink (github.com/ARMmbed)](https://github.com/ARMmbed/DAPLink)
-
++ [CMSIS-DAP (Cortex Microcontroller Software Interface Standard - Debug Access Port) (keil.com)](http://www.keil.com/pack/doc/CMSIS/DAP/html/index.html)
