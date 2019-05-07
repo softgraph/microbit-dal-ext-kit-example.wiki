@@ -32,7 +32,7 @@
 	+ Included in arm-none-eabi-gcc toolchain
 
 + pyOCD
-	+ Arm Cortex-M マイクロコントローラーをサポートするデバッグサーバ
+	+ Arm Cortex-M マイクロコントローラーを CMSIS-DAP 経由でデバッグするためのデバッグサーバ
 	+ https://github.com/mbedmicro/pyOCD
 
 ## About `.vscode/launch.json`
@@ -99,3 +99,7 @@
 
 + [pyOCD (github.com/mbedmicro)](https://github.com/mbedmicro/pyOCD)
 + [Debugging with pyOCD! (os.mbed.com/users/maclobdell)](https://os.mbed.com/users/maclobdell/notebook/debugging-with-pyocd)
+
+## CMSIS-DAP (Cortex Microcontroller Software Interface Standard - Debug Access Port)
+
++ [CMSIS-DAP (keil.com)](http://www.keil.com/pack/doc/CMSIS/DAP/html/index.html)
