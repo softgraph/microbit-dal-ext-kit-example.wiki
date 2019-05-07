@@ -1,4 +1,4 @@
-# Miscellaneous notes for microbit-dal-ext-kit and example
+# Notes for microbit-dal-ext-kit and example
 
 ## README
 
