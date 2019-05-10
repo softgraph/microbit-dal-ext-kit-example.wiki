@@ -17,6 +17,6 @@
 
 ## 参照
 
-+ [micro:bit](REF-(micro:bit)-(ja))
++ [micro:bit](REF-(micro%3abit)-(ja))
 + [オフライン開発ツール](REF-(Build)-(ja))
 + [デバッグツール](REF-(Debug)-(ja))
