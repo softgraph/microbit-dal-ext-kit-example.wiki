@@ -6,7 +6,7 @@
 
 ### micro:bit プログラムファイル (USB ストレージ MICROBIT にドロップ)
 + [Reset the micro:bit to factory defaults (microbit.org)](https://support.microbit.org/support/solutions/articles/19000021613-reset-the-micro-bit-to-factory-defaults)
-+ [micro:bit has old software (1.4.8) with known issues for Bluetooth](https://support.microbit.org/support/solutions/articles/19000074799-micro-bit-has-old-software-1-4-8-with-known-issues-for-bluetooth)
++ [micro:bit has old software (1.4.8) with known issues for Bluetooth (microbit.org)](https://support.microbit.org/support/solutions/articles/19000074799-micro-bit-has-old-software-1-4-8-with-known-issues-for-bluetooth)
 
 ### micro:bit ファームウェアファイル (USB ストレージ MAINTENANCE にドロップ)
 + [Updating your micro:bit firmware (microbit.org)](https://microbit.org/guide/firmware/)
