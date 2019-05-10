@@ -17,6 +17,6 @@
 
 ## References
 
-+ [micro:bit](REF-(micro:bit))
++ [micro:bit](REF-(micro\:bit))
 + [Offline Development Tools](REF-(Build))
 + [Debugging Tools](REF-(Debug))
