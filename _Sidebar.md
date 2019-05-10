@@ -20,6 +20,6 @@ microbit-dal-ext-kit と example のためのノート
 + [README (example)](README-(example)-(ja))
 + [インストール・ビルド・実行](NOTE-(Build)-(ja))
 + [gdb と pyOCD, VS Code によるデバッグ](NOTE-(Debug)-(ja))
-+ [参照 (micro:bit)](REF-(micro:bit)-(ja))
++ [参照 (micro:bit)](REF-(micro%3abit)-(ja))
 + [参照 (オフライン開発ツール)](REF-(Build)-(ja))
 + [参照 (デバッグツール)](REF-(Debug)-(ja))
