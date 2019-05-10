@@ -15,7 +15,8 @@ References
 
 ---
 
-[日本語版] <br>
+[日本語版]
+
 [**microbit-dal-ext-kit と example のためのノート**](Home-(ja))
 
 README
