@@ -1,4 +1,4 @@
-# External Resources
+# References - micro:bit
 
 ## BBC micro:bit
 
