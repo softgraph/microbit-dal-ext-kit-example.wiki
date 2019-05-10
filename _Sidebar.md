@@ -4,9 +4,11 @@ Notes for microbit-dal-ext-kit and example
 + [Home](Home)
 + [README (ext-kit)](README-(ext-kit))
 + [README (example)](README-(example))
-+ [Install, Build and Run](NOTE-Build)
-+ [Debugging with gdb, pyOCD and VS Code](NOTE-Debug)
-+ [External Resources](RES-External)
++ [Install, Build and Run](NOTE-(Build))
++ [Debugging with gdb, pyOCD and VS Code](NOTE-(Debug))
++ [References (micro:bit)](REF-(micro:bit))
++ [References (Offline Development Tools)](REF-(Build))
++ [References (Debugging Tools)](REF-(Debug))
 
 ---
 
@@ -16,6 +18,8 @@ microbit-dal-ext-kit と example のためのノート
 + [Home](Home-(ja))
 + [README (ext-kit)](README-(ext-kit)-(ja))
 + [README (example)](README-(example)-(ja))
-+ [インストール・ビルド・実行](NOTE-Build-(ja))
-+ [gdb と pyOCD, VS Code によるデバッグ](NOTE-Debug-(ja))
-+ [外部リソース](RES-External-(ja))
++ [インストール・ビルド・実行](NOTE-(Build)-(ja))
++ [gdb と pyOCD, VS Code によるデバッグ](NOTE-(Debug)-(ja))
++ [参照 (micro:bit)](REF-(micro:bit)-(ja))
++ [参照 (オフライン開発ツール)](REF-(Build)-(ja))
++ [参照 (デバッグツール)](REF-(Debug)-(ja))

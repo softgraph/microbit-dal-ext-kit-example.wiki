@@ -7,14 +7,16 @@
 
 ## Notes
 
-+ [Install, Build and Run](NOTE-Build)
-+ [Debugging with gdb, pyOCD and VS Code](NOTE-Debug)
++ [Install, Build and Run](NOTE-(Build))
++ [Debugging with gdb, pyOCD and VS Code](NOTE-(Debug))
 
 ## Repositories
 
 + [microbit-dal-ext-kit](../../microbit-dal-ext-kit)
 + [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example)
 
-## Resources
+## References
 
-+ [External Resources](RES-External)
++ [micro:bit](REF-(micro:bit))
++ [Offline Development Tools](REF-(Build))
++ [Debugging Tools](REF-(Debug))

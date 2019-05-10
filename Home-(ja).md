@@ -7,14 +7,16 @@
 
 ## ノート
 
-+ [インストール・ビルド・実行](NOTE-Build-(ja))
-+ [gdb と pyOCD, VS Code によるデバッグ](NOTE-Debug-(ja))
++ [インストール・ビルド・実行](NOTE-(Build)-(ja))
++ [gdb と pyOCD, VS Code によるデバッグ](NOTE-(Debug)-(ja))
 
 ## リポジトリ
 
 + [microbit-dal-ext-kit](../../microbit-dal-ext-kit)
 + [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example)
 
-## リソース
+## 参照
 
-+ [外部リソース](RES-External-(ja))
++ [micro:bit](REF-(micro:bit)-(ja))
++ [オフライン開発ツール](REF-(Build)-(ja))
++ [デバッグツール](REF-(Debug)-(ja))

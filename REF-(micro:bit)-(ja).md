@@ -1,4 +1,4 @@
-# 外部リソース - micro:bit
+# 参照 (micro:bit)
 
 ## BBC micro:bit
 

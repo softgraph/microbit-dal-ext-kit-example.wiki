@@ -1,4 +1,4 @@
-# References - micro:bit
+# References (micro:bit)
 
 ## BBC micro:bit
 

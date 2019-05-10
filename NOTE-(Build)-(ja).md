@@ -10,7 +10,7 @@
 
 ### 1. 開発ツールのインストール
 
-オフライン開発ツールをインストールしてください。詳細は [オフライン開発ツール](#オフライン開発ツール) を参照ください。
+オフライン開発ツールをインストールしてください。詳細は [参照 (オフライン開発ツール)](REF-(Build)-(ja)) を参照ください。
 
 ### 2. 必要なターゲットとモジュールのインストール
 
@@ -56,34 +56,3 @@
 	+ App Mode '`T`' (Generic Transmitter モード、micro:bit のみを利用)
 	+ App Mode '`R`' (Generic Receiver モード、micro:bit のみを利用)
 	+ App Mode '`Z`' (Zip Halo モード、micro:bit と Kitronik Zip Halo ボードを利用)
-
-# 外部リソース
-
-## オフライン開発ツール
-
-### Mac OS X
-1. Installing yotta and dependencies
-	+ [Installation (yottabuild.org)](http://docs.yottabuild.org/#installing)
-	+ [Installing On OS X (yottabuild.org)](http://docs.yottabuild.org/#installing-on-osx)
-1. Installing srecord
-	+ [Install yotta and dependencies - Installation on Mac OSX (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/#install-yotta-and-dependencies_1)
-1. Flashing
-	+ [Flash your micro:bit - Installation on Mac OSX (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/#flash-your-microbit_1)
-
-### Linux
-1. Installing yotta and dependencies
-	+ [Installation (yottabuild.org)](http://docs.yottabuild.org/#installing)
-	+ [Installing On Linux (yottabuild.org)](http://docs.yottabuild.org/#installing-on-linux)
-1. Installing srecord
-	+ [Install yotta and dependencies - Installation on Linux (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/#install-yotta-and-dependencies_2)
-1. Flashing
-	+ [Flash your micro:bit - Installation on Linux (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/#flash-your-microbit_2)
-
-### Windows
-1. Installing yotta and dependencies
-	+ [Installation (yottabuild.org)](http://docs.yottabuild.org/#installing)
-	+ [Installing on Windows (yottabuild.org)](http://docs.yottabuild.org/#installing-on-windows)
-1. Installing srecord
-	+ [Install yotta and dependencies - Installation on Windows (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/#install-yotta-and-dependencies)
-1. Flashing
-	+ [Flash your micro:bit - Installation on Windows (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/offline-toolchains/#flash-your-microbit)
