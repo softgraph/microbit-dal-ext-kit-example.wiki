@@ -1,5 +1,5 @@
 
-Notes for microbit-dal-ext-kit and example
+**Notes for microbit-dal-ext-kit and example**
 
 + [Home](Home)
 + [README (ext-kit)](README-(ext-kit))
@@ -13,7 +13,7 @@ Notes for microbit-dal-ext-kit and example
 ---
 
 [日本語版] <br>
-microbit-dal-ext-kit と example のためのノート
+**microbit-dal-ext-kit と example のためのノート**
 
 + [Home](Home-(ja))
 + [README (ext-kit)](README-(ext-kit)-(ja))
