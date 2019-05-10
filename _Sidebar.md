@@ -6,7 +6,7 @@ Notes for microbit-dal-ext-kit and example
 + [README (example)](README-(example))
 + [Install, Build and Run](NOTE-(Build))
 + [Debugging with gdb, pyOCD and VS Code](NOTE-(Debug))
-+ [References (micro:bit)](REF-(micro:bit))
++ [References (micro:bit)](REF-(micro%3abit))
 + [References (Offline Development Tools)](REF-(Build))
 + [References (Debugging Tools)](REF-(Debug))
 
