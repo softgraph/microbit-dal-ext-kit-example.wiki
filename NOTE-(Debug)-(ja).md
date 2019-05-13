@@ -6,7 +6,7 @@
 	Visual Studio Code <br>
 	(デバッガ UI として)
 </td></tr><tr><td align="center">
-	 C/C++ for Visual Studio Code
+	C/C++ for Visual Studio Code
 </td></tr><tr><td align="center">
 	<code>arm-none-eabi-gdb</code>
 </td></tr><tr><td align="center">

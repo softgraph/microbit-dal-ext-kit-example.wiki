@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+#id_div_information {
+  background-color: #cccccc;
+  color: #000000;
+  font-size: 24px;
+  margin: 4px;
+  padding: 2px 8px 2px 8px;
+}
+
+#id_div_controller {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+button {
+  font-size: 24px;
+  margin: 4px;
+  text-align: center;
+}
+
+input[type="text"] {
+  font-size: 24px;
+  margin: 4px;
+}
