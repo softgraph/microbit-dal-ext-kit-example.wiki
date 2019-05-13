@@ -50,13 +50,24 @@ NOTE: This is an experimental note and the contents are not related to neither `
 1. Name the project (e.g., `BLE`) and save it. The `.hex` file (e.g. `microbit-BLE.hex`) for the program is automatically saved to your `Downloads` folder.
 1. Connect your micro:bit device to a USB port on your PC and make sure that the usb storage named `MICROBIT` is mounted.
 1. Copy the downloaded `.hex` file to the usb storage.
+1. The device shows a square icon.
 
 ### Browser Side
 
+1. Save the following two files.
+	+ [index.html](ble/index.html)
+	+ [main.js](ble/main.js)
+1. Launch Chrome and open `index.html`.
+1. Press `Connect` button. Choose a device named `BBC micro:bit [.....]`.
+1. When connection is established, `Status` field shows `Connected`. Also, the device shows a yes (checkmark) icon.
 
+### After the connection is established
+
+1. Press button A or B on the device. State changes are reported from the device and shown on `Status` field on the browser.
 
 ## References
 
 + [Web Bluetooth (webbluetoothcg.github.io)](https://webbluetoothcg.github.io/web-bluetooth/)
++ [Web Bluetooth API (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API)
 + [Web Bluetooth Samples (googlechrome.github.io)](https://googlechrome.github.io/samples/web-bluetooth/)
 + [JavaScript Tutorial (w3schools.com)](https://www.w3schools.com/js/)

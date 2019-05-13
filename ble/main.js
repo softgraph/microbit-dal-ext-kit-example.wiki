@@ -10,6 +10,8 @@
 			https://lancaster-university.github.io/microbit-docs/resources/bluetooth/bluetooth_profile.html
 */
 
+// ------------------------------------------------------------
+
 /*
 	Device Information
 	UUID:
@@ -35,6 +37,8 @@ const kDeviceInformation = '0000180A-0000-1000-8000-00805F9B34FB';
 */
 
 const kFirmwareRevisionString = '00002A26-0000-1000-8000-00805F9B34FB';
+
+// ------------------------------------------------------------
 
 /*
 	Button Service
@@ -96,7 +100,7 @@ function onConnectButtonClick() {
 	navigator.bluetooth.requestDevice({
 		// acceptAllDevices: true
 		filters: [{
-			namePrefix: 'BBC micro:bit'
+			namePrefix: 'BBC micro:bit'	// e.g., 'BBC micro:bit [vagip]'
 		}],
 		optionalServices: [
 			kButtonService
