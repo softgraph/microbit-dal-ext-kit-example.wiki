@@ -55,8 +55,8 @@
 ### デバイス側
 
 1. PC で Chrome (または任意の browser) を起動する。
-1. [Microsoft Makecode for micro:bit](https://makecode.microbit.org/) へ移動。
-1. 新しいプロジェクト (New Project) を作成。
+1. [Microsoft Makecode for micro:bit](https://makecode.microbit.org/) サイトを開く。
+1. `新しいプロジェクト (New Project)` を作成。
 1. 拡張機能 `Bluetooth` が表示されていない場合、`高度なブロック (Advanced)` → `拡張機能 (Extensions)` から追加する。`Bluetooth` を追加すると 拡張機能 `無線 (Radio)` は削除される。
 1. 編集モードを `ブロック (Blocks)` から `JavaScript` に変更し、次のコードで置き換える。
 
