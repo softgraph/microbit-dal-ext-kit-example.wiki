@@ -70,7 +70,7 @@
 		basic.showIcon(IconNames.Square)
 
 1. `プロジェクトの設定 (Project Settings)` を開き、ペアリング方法を `JustWorks pairing (default)` から `No Pairing Required` に変更する。この設定は本実験に必須。
-1. プロジェクトに名前 (`BLE` など) をつけて保存する。プログラムのための拡張子 `.hex` のファイル (`microbit-BLE.hex` など) が `ダウンロード` フォルダに自動的に保存される。
+1. プロジェクトに名前 (`BLE` など) をつけて保存する。デバイスへの書き込み用の拡張子 `.hex` のファイル (`microbit-BLE.hex` など) が `ダウンロード` フォルダに自動的に保存される。
 1. micro:bit デバイスを PC の USB ポートに接続し、`MICROBIT` の名前の USB ストレージがマウントされたことを確認する。
 1. ダウンロードされた 拡張子 `.hex` のファイルを USB ストレージにコピーする。
 1. Bluetooth 接続が可能になると、デバイスに 四角形 のアイコンが表示される。

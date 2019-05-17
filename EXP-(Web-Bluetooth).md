@@ -72,7 +72,7 @@
 		basic.showIcon(IconNames.Square)
 
 1. Open `Project Settings` and change paring method from `JustWorks pairing (default)` to `No Pairing Required`. This setting is required for this experiment.
-1. Name the project (e.g., `BLE`) and save it. The `.hex` file (e.g. `microbit-BLE.hex`) for the program is automatically saved to your `Downloads` folder.
+1. Name the project (e.g., `BLE`) and save it. The `.hex` file (e.g. `microbit-BLE.hex`) for flashing to the device is automatically saved to your `Downloads` folder.
 1. Connect your micro:bit device to a USB port on your PC and make sure that the usb storage named `MICROBIT` is mounted.
 1. Copy the downloaded `.hex` file to the usb storage.
 1. The device shows a square icon if it's ready for a Bluetooth connection.
