@@ -64,7 +64,7 @@
 	+ Save [main.js](ble/main.js) as `main.js`
 	+ Save [theme.css](ble/theme.css) as `theme.css`
 
-### Operations
+## Operations
 
 1. Launch Chrome and open downloaded `index.html`.
 1. Make sure that the device shows a square icon. Reset the device if it shows a yes (checkmark) icon.
