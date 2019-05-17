@@ -3,7 +3,7 @@
 ## Remark
 
 + This is an experimental note and the contents are not related to neither `microbit-dal-ext-kit` nor `microbit-dal-ext-kit-example`.
-+ The support for Web Bluetooth API may be limited to Chrome >= 56 or Opera >= 43. The following contents are verified using Chrome 74 and Bluetooth Explorer for Xcode 10.2 on macOS 10.14.
++ The support for Web Bluetooth API may be limited to Chrome (>= 56) or Opera (>= 43). The following contents are verified using Chrome 74 and Bluetooth Explorer for Xcode 10.2 on macOS 10.14.
 
 ## Experiment System Structure
 
@@ -14,13 +14,16 @@
 </td></tr><tr><td align="center">
 	Web Bluetooth API
 </td></tr><tr><td align="center">
-	Chrome >= 56 (or Opera >= 43)
+	Chrome (>= 56) <br>
+	or <br>
+	Opera (>= 43)
 </td></tr></table>
 
 ### Device Side
 
 <table><tr><td align="center">
-	Your code written in Blocks/JavaScript using Microsoft Makecode
+	Your code written in Blocks/JavaScript <br>
+	using Microsoft Makecode
 </td></tr><tr><td align="center">
 	micro:bit runtime
 </td></tr><tr><td align="center">
@@ -29,12 +32,12 @@
 
 ## Operations
 
-### Device Side
+### Preparing the device
 
 1. Launch Chrome (or any browser) on your PC.
 1. Go to [Microsoft Makecode for micro:bit](https://makecode.microbit.org/) site.
 1. Create a new empty project.
-1. Add extension `bluetooth` from `Advanced` -> `Extensions` if it is not listed. Note that extension `radio` is removed when you add `bluetooth`.
+1. Add extension `Bluetooth` from `Advanced` -> `Extensions` if it is not listed. Note that extension `Radio` will be removed if you add `Bluetooth`.
 1. Switch editor mode from `Blocks` to `JavaScript` and replace the existing code with the following.
 
 		bluetooth.onBluetoothConnected(function () {
@@ -46,29 +49,34 @@
 		bluetooth.startButtonService()
 		basic.showIcon(IconNames.Square)
 
-1. Open Project Settings and change paring method from `JustWorks pairing (default)` to `No Pairing Required`. This setting is required for the experiment.
+1. Open Project Settings and change paring method from `JustWorks pairing (default)` to `No Pairing Required`. This setting is required for this experiment.
 1. Name the project (e.g., `BLE`) and save it. The `.hex` file (e.g. `microbit-BLE.hex`) for the program is automatically saved to your `Downloads` folder.
 1. Connect your micro:bit device to a USB port on your PC and make sure that the usb storage named `MICROBIT` is mounted.
 1. Copy the downloaded `.hex` file to the usb storage.
 1. The device shows a square icon.
 
-### Browser Side
+### Preparing the browser
 
-1. Save the following three files.
+1. Download the following three files. Make sure that the file names are as below.
 	+ [index.html](ble/index.html)
 	+ [main.js](ble/main.js)
 	+ [theme.css](ble/theme.css)
 1. Launch Chrome and open `index.html`.
-1. Ensure that the device shows a square icon. Reset the device if it shows a yes (checkmark) icon.
-1. Press `Connect` button. Choose a device named `BBC micro:bit [.....]` on the dialog box.
-1. When connection is established, `Status` field shows `Connected`. Also, the device shows a yes (checkmark) icon.
+
+### Establish a connection
+
+1. Make sure that the device shows a square icon. Reset the device if it shows a yes (checkmark) icon.
+1. Press `Connect` button on the browser. Choose a device named `BBC micro:bit [.....]` from the list on the dialog box.
+1. When connection is established, `Connection Status` field shows `Connected`. Also, the device shows a yes (checkmark) icon.
 
 ### After the connection is established
 
-1. Press button A or B on the device. State changes are reported from the device and shown on `Status` field on the browser.
+1. Press button A or B on the device. State changes are reported from the device and shown on `Button Status` field on the browser.
 
 ## References
 
++ [micro:bit Bluetooth Profile (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/ble/profile/)
++ [micro:bit Bluetooth profile specification (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/resources/bluetooth/bluetooth_profile.html)
 + [Web Bluetooth API (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API)
 + [Web Bluetooth Samples (googlechrome.github.io)](https://googlechrome.github.io/samples/web-bluetooth/)
 + [Web Bluetooth (webbluetoothcg.github.io)](https://webbluetoothcg.github.io/web-bluetooth/)
