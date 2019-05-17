@@ -2,7 +2,7 @@
 
 ## Remark
 
-+ This is an experimental note and the contents are not related to neither `microbit-dal-ext-kit` nor `microbit-dal-ext-kit-example`.
++ This note is a result of an experiment usig Web Bluetooth API. The following contents are not related to neither `microbit-dal-ext-kit` nor `microbit-dal-ext-kit-example`.
 + The support for Web Bluetooth API may be limited to Chrome (>= 56) or Opera (>= 43).
 + The following contents are verified on macOS 10.14 using Chrome 74 and Bluetooth Explorer for Xcode 10.2.
 
@@ -10,27 +10,47 @@
 
 ### Device Side
 
-<table><tr><td align="center">
+<table>
+<tr>
+<td align="center">
 	Your code written in <br>
 	Blocks/JavaScript using <br>
 	Microsoft Makecode
-</td></tr><tr><td align="center">
+	</td>
+	</tr>
+<tr>
+<td align="center">
 	micro:bit runtime
-</td></tr><tr><td align="center">
+	</td>
+	</tr>
+<tr>
+<td align="center">
 	micro:bit device
-</td></tr></table>
+	</td>
+	</tr>
+	</table>
 
 ### Browser Side
 
-<table><tr><td align="center">
+<table>
+<tr>
+<td align="center">
 	Your code written in <br>
 	JavaScript
-</td></tr><tr><td align="center">
+	</td>
+	</tr>
+<tr>
+<td align="center">
 	Web Bluetooth API
-</td></tr><tr><td align="center">
+	</td>
+	</tr>
+<tr>
+<td align="center">
 	Chrome (>= 56) or <br>
 	Opera (>= 43)
-</td></tr></table>
+	</td>
+	</tr>
+	</table>
 
 ## Preparation
 

@@ -1,39 +1,58 @@
-# Experimental Note (Controllrig micro:bit device via Web Bluetooth API)
+# 実験ノート (micro:bit デバイスを Web Bluetooth API 経由で制御する)
 
-## Remark
+## 注意
 
-+ This is an experimental note and the contents are not related to neither `microbit-dal-ext-kit` nor `microbit-dal-ext-kit-example`.
-+ The support for Web Bluetooth API may be limited to Chrome (>= 56) or Opera (>= 43). The following contents are verified using Chrome 74 and Bluetooth Explorer for Xcode 10.2 on macOS 10.14.
++ このノートは Web Bluetooth API を使った実験の結果です。以下の内容は `microbit-dal-ext-kit` や `microbit-dal-ext-kit-example` とは関連していません。
++ Web Bluetooth API のサポートは Chrome (>= 56) または Opera (>= 43) に限定されているかもしれません。
++ 以下の内容は macOS 10.14 上で Chrome 74 および Bluetooth Explorer for Xcode 10.2 を使って検証しました。
 
-## Experiment System Structure
+## 実験システム構成
 
-### Browser Side
+### Device 側
 
-<table><tr><td align="center">
-	Your code written in <br>
-	JavaScript
-</td></tr><tr><td align="center">
+<table>
+<tr>
+<td align="center">
+	Microsoft Makecode を使って<br>
+	Blocks/JavaScript で書かれたコード<br>
+	</td>
+	</tr>
+<tr>
+<td align="center">
+	micro:bit runtime
+	</td>
+	</tr>
+<tr>
+<td align="center">
+	micro:bit device
+	</td>
+	</tr>
+	</table>
+
+### Browser 側
+
+<table>
+<tr>
+<td align="center">
+	JavaScript で書かれたコード
+	</td>
+	</tr>
+<tr>
+<td align="center">
 	Web Bluetooth API
-</td></tr><tr><td align="center">
+	</td>
+	</tr>
+<tr>
+<td align="center">
 	Chrome (>= 56) or <br>
 	Opera (>= 43)
-</td></tr></table>
+	</td>
+	</tr>
+	</table>
 
-### Device Side
+## 準備
 
-<table><tr><td align="center">
-	Your code written in <br>
-	Blocks/JavaScript using <br>
-	Microsoft Makecode
-</td></tr><tr><td align="center">
-	micro:bit runtime
-</td></tr><tr><td align="center">
-	micro:bit device
-</td></tr></table>
-
-## Operations
-
-### Preparing the device
+### Device 側
 
 1. Launch Chrome (or any browser) on your PC.
 1. Go to [Microsoft Makecode for micro:bit](https://makecode.microbit.org/) site.
@@ -54,16 +73,16 @@
 1. Name the project (e.g., `BLE`) and save it. The `.hex` file (e.g. `microbit-BLE.hex`) for the program is automatically saved to your `Downloads` folder.
 1. Connect your micro:bit device to a USB port on your PC and make sure that the usb storage named `MICROBIT` is mounted.
 1. Copy the downloaded `.hex` file to the usb storage.
-1. The device shows a square icon.
+1. The device shows a square icon if it's ready for a Bluetooth connection.
 
-### Preparing the browser
+### Browser 側
 
 1. Download the following three files.
 	+ Save [index.html](ble/index.html) as `index.html`
 	+ Save [main.js](ble/main.js) as `main.js`
 	+ Save [theme.css](ble/theme.css) as `theme.css`
 
-### Operations
+## 手順
 
 1. Launch Chrome and open downloaded `index.html`.
 1. Make sure that the device shows a square icon. Reset the device if it shows a yes (checkmark) icon.
@@ -71,7 +90,7 @@
 1. When connection is established, `Connection Status` field on the browser shows `Connected`. Also, the device shows a yes (checkmark) icon.
 1. Press button A or B on the device. State changes are reported from the device and shown on `Button Status` field on the browser.
 
-## References
+## 参照
 
 + [micro:bit Bluetooth Profile (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/ble/profile/)
 + [micro:bit Bluetooth profile specification (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/resources/bluetooth/bluetooth_profile.html)
