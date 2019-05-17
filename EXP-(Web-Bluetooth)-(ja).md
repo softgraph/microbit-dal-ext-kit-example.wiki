@@ -67,6 +67,7 @@
 			basic.showIcon(IconNames.Square)
 		})
 		bluetooth.startButtonService()
+		bluetooth.startLEDService()
 		basic.showIcon(IconNames.Square)
 
 1. `プロジェクトの設定 (Project Settings)` を開き、ペアリング方法を `JustWorks pairing (default)` から `No Pairing Required` に変更する。この設定は本実験に必須。

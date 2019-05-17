@@ -69,6 +69,7 @@
 			basic.showIcon(IconNames.Square)
 		})
 		bluetooth.startButtonService()
+		bluetooth.startLEDService()
 		basic.showIcon(IconNames.Square)
 
 1. Open `Project Settings` and change paring method from `JustWorks pairing (default)` to `No Pairing Required`. This setting is required for this experiment.

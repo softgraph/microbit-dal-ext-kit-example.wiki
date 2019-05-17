@@ -13,6 +13,7 @@ const kIdDeviceInformationText = 'id_textarea_device_information';
 //	<button>
 const kIdConnectButton = 'id_button_connect';
 const kIdDisconnectButton = 'id_button_disconnect';
+const kIdSayHelloButton = 'id_button_say_hello';
 
 // ------------------------------------------------------------
 //	Interface to micro:bit Bluetooth Profile
@@ -121,8 +122,76 @@ const kButtonAState = 'e95dda90-251d-470a-a062-fa1922dfa9a8';
 const kButtonBState = 'e95dda91-251d-470a-a062-fa1922dfa9a8';
 
 // ------------------------------------------------------------
+//	LED Service
+// ------------------------------------------------------------
+
+/*
+	LED Service
+	- UUID:
+		E95DD91D251D470AA062FA1922DFA9A8
+	- Summary:
+		Provides access to and control of LED state. Allows the state (ON or OFF) of all 25 LEDs to be set in a single write operation. 
+		Allows short text strings to be sent by a client for display on the LED matrix and scrolled across at a speed controlled by the Scrolling Delay characteristic.
+*/
+
+const kLedService = 'e95dd91d-251d-470a-a062-fa1922dfa9a8';
+
+/*
+	LED Matrix State
+	- UUID:
+		E95D7B77251D470AA062FA1922DFA9A8
+	- Summary:
+		Allows the state of any|all LEDs in the 5x5 grid to be set to on or off with a single GATT operation.
+		Consists of an array of 5 x utf8 octets, each representing one row of 5 LEDs.
+		Octet 0 represents the first row of LEDs i.e. the top row when the micro:bit is viewed with the edge connector at the bottom and USB connector at the top.
+		Octet 1 represents the second row and so on.
+		In each octet, bit 4 corresponds to the first LED in the row, bit 3 the second and so on. 
+		Bit values represent the state of the related LED: off (0) or on (1).
+		
+		So we have:
+		Octet 0, LED Row 1: bit4 bit3 bit2 bit1 bit0
+		Octet 1, LED Row 2: bit4 bit3 bit2 bit1 bit0
+		Octet 2, LED Row 3: bit4 bit3 bit2 bit1 bit0
+		Octet 3, LED Row 4: bit4 bit3 bit2 bit1 bit0
+		Octet 4, LED Row 5: bit4 bit3 bit2 bit1 bit0
+	Fields:
+		1. LED_Matrix_State : uint8[]
+*/
+
+const kLedMatrixState = 'e95d7b77-251d-470a-a062-fa1922dfa9a8';
+
+/*
+	LED Text
+	- UUID:
+		E95D93EE251D470AA062FA1922DFA9A8
+	- Summary:
+		A short UTF-8 string to be shown on the LED display. Maximum length 20 octets.
+	Fields:
+		1. LED_Text_Value : utf8s
+*/
+
+const kLedText = 'e95d93ee-251d-470a-a062-fa1922dfa9a8';
+
+/*
+	Scrolling Delay
+	- UUID:
+		E95D0D2D251D470AA062FA1922DFA9A8
+	- Summary:
+		Specifies a millisecond delay to wait for in between showing each character on the display.
+	Fields:
+		1. Scrolling_Delay_Value : uint16
+*/
+
+const kScrollingDelay = 'e95d0d2d-251d-470a-a062-fa1922dfa9a8';
+
+// ------------------------------------------------------------
+
+const kScrollingDelayInMilliseconds = 120;
 
 var gDevice = null;
+var gLedMatrixState = null;
+var gLedText = null;
+var gScrollingDelay = null;
 
 window.onload = onWindowLoad;
 
@@ -132,6 +201,8 @@ function onWindowLoad() {
 		'click', onConnectButtonClick, false);
 	document.getElementById(kIdDisconnectButton).addEventListener(
 		'click', onDisconnectButtonClick, false);
+	document.getElementById(kIdSayHelloButton).addEventListener(
+		'click', onSayHelloButtonClick, false);
 };
 
 function onWindowBeforeUnload() {
@@ -147,7 +218,8 @@ function onConnectButtonClick() {
 		}],
 		optionalServices: [
 			kDeviceInformation,
-			kButtonService
+			kButtonService,
+			kLedService
 		]
 	}).then(device => {
 		// device: Promise to BluetoothDevice
@@ -157,7 +229,8 @@ function onConnectButtonClick() {
 		// server: Promise to BluetoothRemoteGATTServer
 		return Promise.all([
 			server.getPrimaryService(kDeviceInformation),
-			server.getPrimaryService(kButtonService)
+			server.getPrimaryService(kButtonService),
+			server.getPrimaryService(kLedService)
 		]);
 	}).then(services => {
 		// services: Promise to [BluetoothGATTService]
@@ -165,16 +238,19 @@ function onConnectButtonClick() {
 			services[0].getCharacteristic(kModelNumberString),
 			//	services[0].getCharacteristic(kSerialNumberString),
 			/*
-				Note that this call is failed with the following error.
+				Note that the above call is failed with the following error.
 				- SecurityError: getCharacteristic(s) called with blocklisted UUID. https://goo.gl/4NeimX
 			*/
 			services[0].getCharacteristic(kFirmwareRevisionString),
 			services[1].getCharacteristic(kButtonAState),
-			services[1].getCharacteristic(kButtonBState)
+			services[1].getCharacteristic(kButtonBState),
+			services[2].getCharacteristic(kLedMatrixState),
+			services[2].getCharacteristic(kLedText),
+			services[2].getCharacteristic(kScrollingDelay)
 		]);
 	}).then(characteristics => {
 		// characteristics: Promise to [BluetoothGATTCharacteristic]
-		const decoder = new TextDecoder('utf-8');
+		const decoder = new TextDecoder();
 		var i = 0;
 		characteristics[i++].readValue().then(data => {
 			// data: Promise to DataView
@@ -203,6 +279,9 @@ function onConnectButtonClick() {
 			characteristic.addEventListener(
 				'characteristicvaluechanged', handleButtonBStateChanged);
 		});
+		gLedMatrixState = characteristics[i++];
+		gLedText = characteristics[i++];
+		gScrollingDelay = characteristics[i++];
 		let statusText = document.getElementById(kIdConnectionStatusText);
 		statusText.value = 'Connected';
 	}).catch(reason => {
@@ -223,6 +302,37 @@ function onDisconnectButtonClick() {
 	}
 	else {
 		statusText.value = 'Not Connected';
+	}
+	gDevice = null;
+	gLedMatrixState = null;
+	gLedText = null;
+	gScrollingDelay = null;
+}
+
+function onSayHelloButtonClick() {
+	if(gScrollingDelay && gLedText) {
+		try {
+			var scrollingDelay = Uint16Array.of(kScrollingDelayInMilliseconds);
+			gScrollingDelay.writeValue(scrollingDelay);
+			const encoder = new TextEncoder();
+			gLedText.writeValue(encoder.encode('Hello'));
+			setTimeout(showCheckmark, kScrollingDelayInMilliseconds * 6 * 6);
+		}
+		catch (reason) {
+			alert(reason);
+		}
+	}
+}
+
+function showCheckmark() {
+	if(gLedMatrixState) {
+		try {
+			var ledMatrix = Uint8Array.of(0x00, 0x01, 0x02, 0x14, 0x08);
+			gLedMatrixState.writeValue(ledMatrix);
+		}
+		catch (reason) {
+			alert(reason);
+		}
 	}
 }
 
