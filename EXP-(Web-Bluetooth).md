@@ -57,10 +57,10 @@
 
 ### Preparing the browser
 
-1. Download the following three files. Make sure that the file names are as below.
-	+ [index.html](ble/index.html)
-	+ [main.js](ble/main.js)
-	+ [theme.css](ble/theme.css)
+1. Download the following three files.
+	+ Save [index.html](ble/index.html) as `index.html`
+	+ Save [main.js](ble/main.js) as `main.js`
+	+ Save [theme.css](ble/theme.css) as `theme.css`
 1. Launch Chrome and open `index.html`.
 
 ### Establish a connection
