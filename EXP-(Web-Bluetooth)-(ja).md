@@ -57,8 +57,8 @@
 1. PC で Chrome (または任意の browser) を起動する。
 1. [Microsoft Makecode for micro:bit](https://makecode.microbit.org/) へ移動。
 1. 新しいプロジェクト (New Project) を作成。
-1. 拡張機能 `Bluetooth` が表示されていない場合、`高度なブロック` (`Advanced`) -> `拡張機能` (`Extensions`) から追加する。`Bluetooth` を追加すると 拡張機能 `無線` (`Radio`) は削除される。
-1. 編集モードを `ブロック` (`Blocks`) から `JavaScript` に変更し、次のコードで置き換える。
+1. 拡張機能 `Bluetooth` が表示されていない場合、`高度なブロック (Advanced)` → `拡張機能 (Extensions)` から追加する。`Bluetooth` を追加すると 拡張機能 `無線 (Radio)` は削除される。
+1. 編集モードを `ブロック (Blocks)` から `JavaScript` に変更し、次のコードで置き換える。
 
 		bluetooth.onBluetoothConnected(function () {
 			basic.showIcon(IconNames.Yes)
@@ -69,11 +69,11 @@
 		bluetooth.startButtonService()
 		basic.showIcon(IconNames.Square)
 
-1. `プロジェクトの設定` (`Project Settings`) を開き、ペアリング方法を `JustWorks pairing (default)` から `No Pairing Required` に変更する。この設定は本実験に必須。
+1. `プロジェクトの設定 (Project Settings)` を開き、ペアリング方法を `JustWorks pairing (default)` から `No Pairing Required` に変更する。この設定は本実験に必須。
 1. プロジェクトに名前 (`BLE` など) をつけて保存する。プログラムのための拡張子 `.hex` のファイル (`microbit-BLE.hex` など) が `ダウンロード` フォルダに自動的に保存される。
-1. micro:bit デバイスを PC の USB ポートに接続し、`MICROBIT` の USB ストレージがマウントされたことを確認する。
+1. micro:bit デバイスを PC の USB ポートに接続し、`MICROBIT` の名前の USB ストレージがマウントされたことを確認する。
 1. ダウンロードされた 拡張子 `.hex` のファイルを USB ストレージにコピーする。
-1. Bluetooth 接続可能になると、デバイスに 四角形 のアイコンが表示される。
+1. Bluetooth 接続が可能になると、デバイスに 四角形 のアイコンが表示される。
 
 ### ブラウザ側
 
