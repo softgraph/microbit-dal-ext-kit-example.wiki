@@ -3,21 +3,10 @@
 ## Remark
 
 + This is an experimental note and the contents are not related to neither `microbit-dal-ext-kit` nor `microbit-dal-ext-kit-example`.
-+ The support for Web Bluetooth API may be limited to Chrome (>= 56) or Opera (>= 43). The following contents are verified using Chrome 74 and Bluetooth Explorer for Xcode 10.2 on macOS 10.14.
++ The support for Web Bluetooth API may be limited to Chrome (>= 56) or Opera (>= 43).
++ The following contents are verified on macOS 10.14 using Chrome 74 and Bluetooth Explorer for Xcode 10.2.
 
 ## Experiment System Structure
-
-### Browser Side
-
-<table><tr><td align="center">
-	Your code written in <br>
-	JavaScript
-</td></tr><tr><td align="center">
-	Web Bluetooth API
-</td></tr><tr><td align="center">
-	Chrome (>= 56) or <br>
-	Opera (>= 43)
-</td></tr></table>
 
 ### Device Side
 
@@ -31,9 +20,21 @@
 	micro:bit device
 </td></tr></table>
 
-## Operations
+### Browser Side
 
-### Preparing the device
+<table><tr><td align="center">
+	Your code written in <br>
+	JavaScript
+</td></tr><tr><td align="center">
+	Web Bluetooth API
+</td></tr><tr><td align="center">
+	Chrome (>= 56) or <br>
+	Opera (>= 43)
+</td></tr></table>
+
+## Preparation
+
+### Device Side
 
 1. Launch Chrome (or any browser) on your PC.
 1. Go to [Microsoft Makecode for micro:bit](https://makecode.microbit.org/) site.
@@ -54,9 +55,9 @@
 1. Name the project (e.g., `BLE`) and save it. The `.hex` file (e.g. `microbit-BLE.hex`) for the program is automatically saved to your `Downloads` folder.
 1. Connect your micro:bit device to a USB port on your PC and make sure that the usb storage named `MICROBIT` is mounted.
 1. Copy the downloaded `.hex` file to the usb storage.
-1. The device shows a square icon.
+1. The device shows a square icon if it's ready for a Bluetooth connection.
 
-### Preparing the browser
+### Browser Side
 
 1. Download the following three files.
 	+ Save [index.html](ble/index.html) as `index.html`
