@@ -10,20 +10,21 @@
 ### Browser Side
 
 <table><tr><td align="center">
-	Your code written in JavaScript
+	Your code written in <br>
+	JavaScript
 </td></tr><tr><td align="center">
 	Web Bluetooth API
 </td></tr><tr><td align="center">
-	Chrome (>= 56) <br>
-	or <br>
+	Chrome (>= 56) or <br>
 	Opera (>= 43)
 </td></tr></table>
 
 ### Device Side
 
 <table><tr><td align="center">
-	Your code written in Blocks/JavaScript <br>
-	using Microsoft Makecode
+	Your code written in <br>
+	Blocks/JavaScript using <br>
+	Microsoft Makecode
 </td></tr><tr><td align="center">
 	micro:bit runtime
 </td></tr><tr><td align="center">
@@ -61,16 +62,13 @@
 	+ Save [index.html](ble/index.html) as `index.html`
 	+ Save [main.js](ble/main.js) as `main.js`
 	+ Save [theme.css](ble/theme.css) as `theme.css`
-1. Launch Chrome and open `index.html`.
 
-### Establish a connection
+### Operations
 
+1. Launch Chrome and open downloaded `index.html`.
 1. Make sure that the device shows a square icon. Reset the device if it shows a yes (checkmark) icon.
 1. Press `Connect` button on the browser. Choose a device named `BBC micro:bit [.....]` from the list on the dialog box.
-1. When connection is established, `Connection Status` field shows `Connected`. Also, the device shows a yes (checkmark) icon.
-
-### After the connection is established
-
+1. When connection is established, `Connection Status` field on the browser shows `Connected`. Also, the device shows a yes (checkmark) icon.
 1. Press button A or B on the device. State changes are reported from the device and shown on `Button Status` field on the browser.
 
 ## References
