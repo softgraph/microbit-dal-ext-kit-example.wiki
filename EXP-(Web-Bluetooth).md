@@ -1,6 +1,9 @@
 # Experimental Note (Controllrig micro:bit device via Web Bluetooth API)
 
-NOTE: This is an experimental note and the contents are not related to neither `microbit-dal-ext-kit` nor `microbit-dal-ext-kit-example`.
+## Remark
+
++ This is an experimental note and the contents are not related to neither `microbit-dal-ext-kit` nor `microbit-dal-ext-kit-example`.
++ The support for Web Bluetooth API may be limited to Chrome >= 56 or Opera >= 43. The following contents are verified using Chrome 74 and Bluetooth Explorer for Xcode 10.2 on macOS 10.14.
 
 ## Experiment System Structure
 
@@ -11,10 +14,7 @@ NOTE: This is an experimental note and the contents are not related to neither `
 </td></tr><tr><td align="center">
 	Web Bluetooth API
 </td></tr><tr><td align="center">
-	Chrome 74 (74.0.3729.131)<br>
-	(or any browser supporting Web Bluetooth)
-</td></tr><tr><td align="center">
-	macOS 10.14 (10.14.4)
+	Chrome >= 56 (or Opera >= 43)
 </td></tr></table>
 
 ### Device Side
@@ -41,7 +41,7 @@ NOTE: This is an experimental note and the contents are not related to neither `
 			basic.showIcon(IconNames.Yes)
 		})
 		bluetooth.onBluetoothDisconnected(function () {
-			basic.showIcon(IconNames.No)
+			basic.showIcon(IconNames.Square)
 		})
 		bluetooth.startButtonService()
 		basic.showIcon(IconNames.Square)
@@ -54,11 +54,13 @@ NOTE: This is an experimental note and the contents are not related to neither `
 
 ### Browser Side
 
-1. Save the following two files.
+1. Save the following three files.
 	+ [index.html](ble/index.html)
 	+ [main.js](ble/main.js)
+	+ [theme.css](ble/theme.css)
 1. Launch Chrome and open `index.html`.
-1. Press `Connect` button. Choose a device named `BBC micro:bit [.....]`.
+1. Ensure that the device shows a square icon. Reset the device if it shows a yes (checkmark) icon.
+1. Press `Connect` button. Choose a device named `BBC micro:bit [.....]` on the dialog box.
 1. When connection is established, `Status` field shows `Connected`. Also, the device shows a yes (checkmark) icon.
 
 ### After the connection is established
@@ -67,7 +69,7 @@ NOTE: This is an experimental note and the contents are not related to neither `
 
 ## References
 
-+ [Web Bluetooth (webbluetoothcg.github.io)](https://webbluetoothcg.github.io/web-bluetooth/)
 + [Web Bluetooth API (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API)
 + [Web Bluetooth Samples (googlechrome.github.io)](https://googlechrome.github.io/samples/web-bluetooth/)
++ [Web Bluetooth (webbluetoothcg.github.io)](https://webbluetoothcg.github.io/web-bluetooth/)
 + [JavaScript Tutorial (w3schools.com)](https://www.w3schools.com/js/)

@@ -1,25 +1,13 @@
 @charset "UTF-8";
 
-#id_div_information {
-  background-color: #cccccc;
-  color: #000000;
-  font-size: 24px;
-  margin: 4px;
-  padding: 2px 8px 2px 8px;
+body {
+  background-color: #f0f0f0;
 }
 
-#id_div_controller {
-  background-color: #ffffff;
-  color: #000000;
+div, button, input[type=text], textarea {
+  font-size: 20px;
 }
 
-button {
-  font-size: 24px;
-  margin: 4px;
-  text-align: center;
-}
-
-input[type="text"] {
-  font-size: 24px;
-  margin: 4px;
+td {
+	vertical-align: top
 }
