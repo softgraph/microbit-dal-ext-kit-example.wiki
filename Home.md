@@ -1,8 +1,8 @@
 # Notes for microbit-dal-ext-kit and example
 
 ## README
-+ [microbit-dal-ext-kit](../../microbit-dal-ext-kit/README.md)
-+ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example/README.md)
++ [microbit-dal-ext-kit](../../microbit-dal-ext-kit/blob/master/README.md)
++ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example/blob/master/README.md)
 
 ## Notes
 + [Install, Build and Run](NOTE-(Build))

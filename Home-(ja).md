@@ -1,8 +1,8 @@
 # microbit-dal-ext-kit と example のためのノート
 
 ## README
-+ [microbit-dal-ext-kit](../../microbit-dal-ext-kit/README.ja.md)
-+ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example/README.ja.md)
++ [microbit-dal-ext-kit](../../microbit-dal-ext-kit/blob/master/README.ja.md)
++ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example/blob/master/README.ja.md)
 
 ## ノート
 + [インストール・ビルド・実行](NOTE-(Build)-(ja))
