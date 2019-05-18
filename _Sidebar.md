@@ -1,16 +1,12 @@
 [**Notes for microbit-dal-ext-kit and example**](Home)
 
 README
-+ [microbit-dal-ext-kit](README-(ext-kit))
-+ [microbit-dal-ext-kit-example](README-(example))
++ [microbit-dal-ext-kit](../../microbit-dal-ext-kit/README.md)
++ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example/README.md)
 
 Notes
 + [Install, Build and Run](NOTE-(Build))
 + [Debugging with gdb, pyOCD and VS Code](NOTE-(Debug))
-
-Repositories
-+ [microbit-dal-ext-kit](../../microbit-dal-ext-kit)
-+ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example)
 
 References
 + [micro:bit](REF-(micro%3abit))
@@ -23,16 +19,12 @@ References
 [**microbit-dal-ext-kit と example のためのノート**](Home-(ja))
 
 README
-+ [microbit-dal-ext-kit](README-(ext-kit)-(ja))
-+ [microbit-dal-ext-kit-example](README-(example)-(ja))
++ [microbit-dal-ext-kit](../../microbit-dal-ext-kit/README.ja.md)
++ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example/README.ja.md)
 
 ノート
 + [インストール・ビルド・実行](NOTE-(Build)-(ja))
 + [gdb と pyOCD, VS Code によるデバッグ](NOTE-(Debug)-(ja))
-
-リポジトリ
-+ [microbit-dal-ext-kit](../../microbit-dal-ext-kit)
-+ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example)
 
 参照
 + [micro:bit](REF-(micro%3abit)-(ja))
