@@ -93,9 +93,17 @@
 
 ## 参照
 
+### micro:bit Bluetooth Profile
+
 + [micro:bit Bluetooth Profile (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/ble/profile/)
 + [micro:bit Bluetooth profile specification (lancaster-university.github.io)](https://lancaster-university.github.io/microbit-docs/resources/bluetooth/bluetooth_profile.html)
+
+### Web Bluetooth
+
 + [Web Bluetooth API (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API)
 + [Web Bluetooth Samples (googlechrome.github.io)](https://googlechrome.github.io/samples/web-bluetooth/)
 + [Web Bluetooth (webbluetoothcg.github.io)](https://webbluetoothcg.github.io/web-bluetooth/)
+
+### JavaScript
+
 + [JavaScript Tutorial (w3schools.com)](https://www.w3schools.com/js/)

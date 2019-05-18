@@ -186,12 +186,11 @@ const kScrollingDelay = 'e95d0d2d-251d-470a-a062-fa1922dfa9a8';
 
 // ------------------------------------------------------------
 
-const kScrollingDelayInMilliseconds = 120;
+const kScrollingDelayInMilliseconds = 100;
 
 var gDevice = null;
 var gLedMatrixState = null;
 var gLedText = null;
-var gScrollingDelay = null;
 
 window.onload = onWindowLoad;
 
@@ -281,7 +280,45 @@ function onConnectButtonClick() {
 		});
 		gLedMatrixState = characteristics[i++];
 		gLedText = characteristics[i++];
-		gScrollingDelay = characteristics[i++];
+
+		/*
+			The following `data` definitions are available except for (a)
+			as a parameter for writeValue() to Scrolling_Delay_Value of uint16.
+			Because `DataView` is a common interface for low-level data conversion,
+			it seems only (a) is correct, but the result is not.
+		*/
+
+		/*
+			- (a) DataView contains a uint16 value
+		*
+		var data = new DataView(new ArrayBuffer(2));
+		data.setUint16(0, kScrollingDelayInMilliseconds);
+		*/
+
+		/*
+			- (b) DataView contains a swapped uint16 value
+		*
+		var data = new DataView(new ArrayBuffer(2));
+		data.setUint16(0,
+			((kScrollingDelayInMilliseconds << 8) & 0xff00) +
+			((kScrollingDelayInMilliseconds >> 8) & 0x00ff)
+		);
+		*/
+
+		/*
+			- (c) DataView contains a uint8 value
+		*
+		var data = new DataView(new ArrayBuffer(1));
+		data.setUint8(0, kScrollingDelayInMilliseconds);
+		*/
+
+		/*
+			- (d) Uint16Array with an element
+		*/
+		var data = Uint16Array.of(kScrollingDelayInMilliseconds);
+
+		characteristics[i++].writeValue(data /* as ArrayBuffer */);
+
 		let statusText = document.getElementById(kIdConnectionStatusText);
 		statusText.value = 'Connected';
 	}).catch(reason => {
@@ -306,14 +343,11 @@ function onDisconnectButtonClick() {
 	gDevice = null;
 	gLedMatrixState = null;
 	gLedText = null;
-	gScrollingDelay = null;
 }
 
 function onSayHelloButtonClick() {
-	if(gScrollingDelay && gLedText) {
+	if(gLedText) {
 		try {
-			var scrollingDelay = Uint16Array.of(kScrollingDelayInMilliseconds);
-			gScrollingDelay.writeValue(scrollingDelay);
 			const encoder = new TextEncoder();
 			gLedText.writeValue(encoder.encode('Hello'));
 			setTimeout(showCheckmark, kScrollingDelayInMilliseconds * 6 * 6);
@@ -327,8 +361,30 @@ function onSayHelloButtonClick() {
 function showCheckmark() {
 	if(gLedMatrixState) {
 		try {
-			var ledMatrix = Uint8Array.of(0x00, 0x01, 0x02, 0x14, 0x08);
-			gLedMatrixState.writeValue(ledMatrix);
+			/*
+				The following `data` definitions are available as a parameter for
+				writeValue() to LED_Matrix_State of uint8[].
+				Because `DataView` is a common interface for low-level data conversion,
+				it seems (a) is the most correct, but (b) is simpler and also valid for uint8 stream.
+			*/
+
+			/*
+				- (a) DataView contains 5 uint8 values
+			*
+			var data = new DataView(new ArrayBuffer(5));
+			data.setUint8(0, 0x00);
+			data.setUint8(1, 0x01);
+			data.setUint8(2, 0x02);
+			data.setUint8(3, 0x14);
+			data.setUint8(4, 0x08);
+			*/
+
+			/*
+				- (b) Uint8Array with 5 elements
+			*/
+			var data = Uint8Array.of(0x00, 0x01, 0x02, 0x14, 0x08);
+
+			gLedMatrixState.writeValue(data /* as ArrayBuffer */);
 		}
 		catch (reason) {
 			alert(reason);
