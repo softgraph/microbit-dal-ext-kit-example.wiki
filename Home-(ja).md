@@ -1,3 +1,5 @@
+[ [English](Home) ] [ 日本語 ]
+
 # microbit-dal-ext-kit と example のためのノート
 
 ## README
