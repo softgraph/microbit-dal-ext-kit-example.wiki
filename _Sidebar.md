@@ -23,8 +23,8 @@ References
 
 README
 
-+ [microbit-dal-ext-kit](../../microbit-dal-ext-kit/blob/master/README.ja.md)
-+ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example/blob/master/README.ja.md)
++ [microbit-dal-ext-kit](../../microbit-dal-ext-kit/blob/master/README_ja.md)
++ [microbit-dal-ext-kit-example](../../microbit-dal-ext-kit-example/blob/master/README_ja.md)
 
 ノート
 
